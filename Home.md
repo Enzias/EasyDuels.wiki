@@ -1,0 +1,20 @@
+# EasyDuels Wiki!
+
+![EasyDuels](https://i.goopics.net/2ERxJ.png)
+
+## Welcome!
+EasyDuels is a plugin for **spigot servers**, offering a **new 1v1 system** for your server. It has many features allowing you to **customize everything.** It only allows you to have a **single arena** on your server. Here are some features:
+
+* A single arena for your players to fight in 1v1.
+* Supports your language (fully customizable messages).
+* A lot of configurable settings.
+* Fully customizable countdown (never seen before)!
+
+If you need support, check the wiki. Most questions you may have should be answered here.
+For any issue or suggestion click [here](https://github.com/Enzias/EasyDuels/issues).
+
+## Links
+* [Download]() (Spigot) Soon!
+* [Download]() (Direct) Soon!
+* [Wiki](https://github.com/Enzias/EasyDuels/wiki)
+* [Report an Issue](https://github.com/Enzias/EasyDuels/issues)
