@@ -1,18 +1,18 @@
 ![EasyDuels](https://i.goopics.net/2ERxJ.png)
 
-# Home
+## Home
 
 * [Home Page]()
 * [Download]()
 * [Setup]()
 
-# Basics
+## Basics
 
 * [Permissions]()
 * [Commands]()
 * [Changelog]()
 
-# Configuration
+## Configuration
 
 * [Basic Configuration]()
 * [Arena Setup]()
