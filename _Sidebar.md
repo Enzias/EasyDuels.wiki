@@ -22,7 +22,7 @@
 * [Arena Setup](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup)
 * [Messages Setup](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup)
 * [Settings Setup](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup)
-* [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Lobby-count)
+* [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup)
   * [Lobby count]()
   * [Fight count]()
   * [End count]()
