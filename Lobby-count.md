@@ -11,7 +11,7 @@ This page will give you all the information you need to change the lobby timer p
 In this part, you can completely customize countdowns.
 You can set many actions for each second of the timer. (For example, check the [Basic Configuration](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration)). Want to delete an action? No problem, leave it blank or remove the line.
 
-Available actions:
+### Available actions:
 
 * **message-to-players**: Send a message to both dueling players.
   * Available Placeholders: %player1% & %player2%
