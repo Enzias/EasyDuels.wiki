@@ -7,7 +7,7 @@
 
 * [Home Page]()
 * [Download]() **Soon !**
-* [Setup]()
+* [Setup](https://github.com/Enzias/EasyDuels/wiki/Setup)
 
 ## Basics
 
