@@ -49,3 +49,10 @@ This page will give you all the information you need to change the messages part
     
   * **expired-request**: When a duel request has expired.
   * **no-command**: If a player uses a blocked command in a duel fight.
+The following messages are the result's message. (Check Countdown Setup)
+  * **no-winner**: If there is no winner at the end of a duel.
+    * Available placeholders: `%player1%/%player2%` - Players that were fighting in a duel.
+  * **duel-win**: Message to the winner of a duel.
+    * Available placeholders: `%winner%/%loser%` - The winner and the loser of a duel.
+  * **duel-lost**: Message to the loser of a duel.
+    * Available placeholders: `%winner%/%loser%` - The winner and the loser of a duel.
