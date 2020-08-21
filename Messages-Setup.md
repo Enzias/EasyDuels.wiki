@@ -1,12 +1,14 @@
 # Messages Setup
 
 This page will give you all the information you need to change the messages part of your configuration file.
+At the moment, you can modify these messages only via the configuration file. 
+All messages support HEX colors for 1.16 versions and basic Minecraft colors. 
 
 ***
 
 ## Config explanation
 
-* **player** : All these messages can be sent to players without any admin permission.
+* **player**: All these messages can be sent to players without any admin permission.
   * **no-permission**: If a player doesn't have enough permission to do a command.
 
   * **help-message**: If a player does "/easyduels help". This message supports multiple lines.
@@ -34,7 +36,7 @@ This page will give you all the information you need to change the messages part
 
   * **arena-not-empty**: If the arena is not empty when a player accepts a duel request.
 
-  * **request-sent**: When a player send a duel request.
+  * **request-sent**: When a player sends a duel request.
     * Available placeholders: `%player%` - The player you sent a duel request to.
 
   * **duel-request**: Will be sent if a player receives a duel request.
@@ -59,3 +61,12 @@ The following messages are the result's message. (Check Countdown Setup)
 
   * **duel-lost**: Message to the loser of a duel.
     * Available placeholders: `%winner%/%loser%` - The winner and the loser of a duel.
+***
+* **admin**: All these messages are intended for administrators.
+  * **help-message**: If an admin does "/easyduels admin help". This message supports multiple lines.
+
+  * **set-spawn-1**: When an admin set the first spawn point.
+  
+  * **set-spawn-2**: When an admin set the second spawn point.
+
+  * **reloaded**: When an admin reloads the plugin.
