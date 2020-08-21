@@ -6,7 +6,7 @@
 ## Home
 
 * [Home Page]()
-* [Download]()
+* [Download]() **Soon !**
 * [Setup]()
 
 ## Basics
