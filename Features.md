@@ -1,4 +1,4 @@
-## Features
+### Features
 
 ### Here are some features of EasyDuels!
 
