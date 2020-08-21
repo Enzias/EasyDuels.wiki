@@ -18,7 +18,7 @@
 
 ## Configuration
 
-* [Basic Configuration]()
+* [Basic Configuration](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration)
 * [Arena Setup]()
 * [Messages Setup]()
 * [Settings Setup]()
