@@ -5,13 +5,13 @@
 
 ## Home
 
-* [Home Page]()
+* [Home Page](https://github.com/Enzias/EasyDuels/wiki)
 * [Download]() **Soon !**
 * [Setup](https://github.com/Enzias/EasyDuels/wiki/Setup)
 
 ## Basics
 
-* [Features]()
+* [Features](https://github.com/Enzias/EasyDuels/wiki/Features)
 * [Changelog]()
 * [Permissions]()
 * [Commands]()
