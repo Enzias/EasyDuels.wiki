@@ -1,4 +1,4 @@
-# Arena Setup
+### Arena Setup
 
 This page will give you all the information you need to change the arena part of your configuration file.
 
