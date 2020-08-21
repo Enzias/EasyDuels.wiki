@@ -3,7 +3,7 @@
 ![EasyDuels](https://i.goopics.net/2ERxJ.png)
 
 ## Welcome!
-EasyDuels is a plugin for **spigot servers**, offering a **new 1v1 system** for your server. It has many features allowing you to **customize everything.** It only allows you to have a **single arena** on your server. Here are some features:
+EasyDuels is a plugin for **spigot servers** (1.12 - 1.16.2), offering a **new 1v1 system** for your server. It has many features allowing you to **customize everything.** It only allows you to have a **single arena** on your server. Here are some features:
 
 * A single arena for your players to fight in 1v1.
 * Supports your language (fully customizable messages).
