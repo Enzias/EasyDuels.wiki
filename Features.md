@@ -1,0 +1,25 @@
+## Features
+
+### Here are some features of EasyDuels!
+
+* A single arena for your players to fight in 1v1.
+* Custom spawn points and world.
+* Supports 1.12 to 1.16.2.
+* Configurable Settings
+  * Blacklisted & whitelisted Commands in duels.
+  * Custom duels request.
+  * Supports Sync and Async timers.
+  * 100% configurable timers and countdowns.
+  * Send messages, players & console commands, title, sound, action bar, broadcast.
+  * Change Gamemode.
+* Lightweight and easily configurable. 
+* More than 25 configurable messages (EasyDuels supports your language).
+
+## Soon!
+
+### Here are some features that will be added to the plugin.
+
+* Queue system.
+* Money Bet.
+* Kits.
+* Custom API
