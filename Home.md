@@ -8,7 +8,7 @@ EasyDuels is a plugin for **spigot servers**, offering a **new 1v1 system** for 
 * A single arena for your players to fight in 1v1.
 * Supports your language (fully customizable messages).
 * A lot of configurable settings.
-* Fully customizable countdown (never seen before)!
+* Fully customizable timer & countdown (never seen before)!
 
 If you need support, check the wiki. Most questions you may have should be answered here.
 For any issue or suggestion click [here](https://github.com/Enzias/EasyDuels/issues).
