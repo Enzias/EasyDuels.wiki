@@ -1,4 +1,4 @@
-![EasyDuels](https://i.goopics.net/2ERxJ.png)
+# ![EasyDuels](https://i.goopics.net/XVWoq.png) EasyDuels
 
 ## Home
 
