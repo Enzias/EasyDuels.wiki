@@ -1,6 +1,6 @@
 ### Countdown Setup
 
-This page will give you all the information you need to change the timer part of your configuration file.
+This page will give you all the information you need to change the timer part of your configuration file. You can customize every part of the cooldowns and timer with the config.yml file.
 
 ***
 
