@@ -1,4 +1,4 @@
-# Basic Configuration
+### Basic Configuration
 
 This config.yml file is provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change it as you wish.
 You will only find the configuration file. If you want to know how to change it, please check the other parts of the "configuration" section of the wiki.
