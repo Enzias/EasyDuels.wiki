@@ -1,5 +1,7 @@
 ### Permissions
 
+Here you can find all EasyDuels permissions.
+
 ## Permissions lists
 
 * [easyduels.*](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduels)
