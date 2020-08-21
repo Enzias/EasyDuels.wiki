@@ -12,7 +12,7 @@
 ## Basics
 
 * [Features](https://github.com/Enzias/EasyDuels/wiki/Features)
-* [Changelog]()
+* [Changelog](https://github.com/Enzias/EasyDuels/wiki/Changelog)
 * [Permissions]()
 * [Commands]()
 
