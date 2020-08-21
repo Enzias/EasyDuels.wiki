@@ -11,9 +11,10 @@
 
 ## Basics
 
+* [Features]()
+* [Changelog]()
 * [Permissions]()
 * [Commands]()
-* [Changelog]()
 
 ## Configuration
 
