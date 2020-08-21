@@ -2,10 +2,10 @@
 
 ## Permissions lists
 
-* [easyduels.*]()
-  * [easyduels.admin]()
-  * [easyduels.duel]()
-  * [easyduels.help]()
+* [easyduels.*](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduels)
+  * [easyduels.admin](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadmin)
+  * [easyduels.duel](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsduel)
+  * [easyduels.help](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelshelp)
 
 
 ***
