@@ -1,4 +1,7 @@
-# Commands
+### Commands
+
+Here you can find all EasyDuels commands.
+ ***
 
 * Permissions for everything can be found [here](https://github.com/Enzias/EasyDuels/wiki/Permissions).
 * \<argument> indicates the argument is required.
