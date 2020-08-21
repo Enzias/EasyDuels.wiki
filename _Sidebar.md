@@ -1,5 +1,4 @@
 ![EasyDuels](https://i.goopics.net/XVWoq.png)
-
 ## Home
 
 * [Home Page]()
