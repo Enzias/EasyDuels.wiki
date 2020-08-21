@@ -9,8 +9,14 @@ This page will give you all the information you need to change the lobby timer p
 ***
 * **actions**:
 In this part, you can completely customize countdowns.
-You can set many actions for each second of the timer. (For example, check the [Basic Configuration](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration).
+You can set many actions for each second of the timer. (For example, check the [Basic Configuration](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration)). Want to delete an action? No problem, leave it blank or remove the line.
 
 Available actions:
 
-* 
+* **message-to-players**: Send a message to both dueling players.
+  * Available Placeholders: %player1% & %player2%
+* **title-to-players**: Show a title and a subtitle to both dueling players. The first line must be the title and the second the subtitle.
+* **sound-to-players**: Play a sound to both dueling players.
+  * **sound-id**: Sound ID can be found by googling "SPIGOT SOUND \<your-server-version>". You can find the last-update sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+  * **volume** (optional): The sound volume.
+  * **pitch** (optional): The sound pitch.
