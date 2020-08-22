@@ -1,6 +1,6 @@
 ## How to install EasyDuels on your server?
 
-1. [Download]() the latest version of EasyDuels.
+1. [Download](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/) the latest version of EasyDuels.
 
 2. Drag and drop the .jar file from your download folder to your plugins folder.
 3. Start or restart your server (Do not use reload command).
