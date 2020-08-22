@@ -77,7 +77,7 @@ settings:
       - 'tell'
       - 'ban'
   timer:
-    sync-timer: false
+    sync-timer: true
     request:
       expiration: 30
     lobby:
