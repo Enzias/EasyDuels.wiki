@@ -6,7 +6,7 @@
 ## Home
 
 * [Home Page](https://github.com/Enzias/EasyDuels/wiki)
-* [Download]() **Soon !**
+* [Download](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/) **Now Available!**
 * [Installation](https://github.com/Enzias/EasyDuels/wiki/Setup)
 
 ## Basics
