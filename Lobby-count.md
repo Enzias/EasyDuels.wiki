@@ -14,9 +14,23 @@ You can set many actions for each second of the timer. (For example, check the [
 ### Available actions:
 
 * **message-to-players**: Send a message to both dueling players.
-  * Available Placeholders: %player1% & %player2%
+  * Available Placeholders: %player1% & %player2%.
+
 * **title-to-players**: Show a title and a subtitle to both dueling players. The first line must be the title and the second the subtitle.
+
 * **sound-to-players**: Play a sound to both dueling players.
   * **sound-id**: Sound ID can be found by googling "SPIGOT SOUND \<your-server-version>". You can find the last-update sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
   * **volume** (optional): The sound volume.
   * **pitch** (optional): The sound pitch.
+
+* **actionbar-to-players**: Show an action bar to both dueling players.
+  * Available Placeholders: %player1% & %player2%.
+
+* **players-command**: Force both dueling players to run a command.
+  * Available Placeholders: %opponent% %player% (i.g /message %opponent% Good Luck! -> Both players will send to their opponent Good Luck!).
+
+* **console-command**: Run a command as the console.
+  * Available Placeholders: %player1% & %player2%.
+
+* **broadcast**: Broadcast a message to the server.
+  * Available Placeholders: %player1% & %player2%.
