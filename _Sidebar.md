@@ -25,5 +25,5 @@
 * [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup)
   * [Lobby count](https://github.com/Enzias/EasyDuels/wiki/Lobby-count)
   * [Fight count](https://github.com/Enzias/EasyDuels/wiki/Fight-count)
-  * [End count]()
+  * [End count](https://github.com/Enzias/EasyDuels/wiki/End-count)
 #
