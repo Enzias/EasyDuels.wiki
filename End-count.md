@@ -1,0 +1,47 @@
+### End count
+
+This page will give you all the information you need to change the end timer part of your configuration file. The end timer is the time between the end of the match and the moment when players will be teleported to their last locations.
+
+*** 
+
+* **duration**: Time in seconds before the start of the fight.
+* **gamemode**: Here you can set the game mode of both players at the end of the match.
+***
+* **actions**:
+In this part, you can completely customize end countdowns.
+For technical reasons, you can't set actions for each second of the timer. Every action is done at the moment when the fight is over.Want to delete an action? No problem, leave it blank or remove the line.
+
+### Available actions:
+
+* **results-message**: If set to true: Send to the winner of the duel the duel-win message. Send to the loser of the duel the duel-lost message. If there is no winner, send the no-winner message to both players (Check [Messages Setup](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup)). Note: If you want to disable those messages, set the variable to false, do not remove the line.
+
+* **fake-explosion**: If set to true, it will create an explosion at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
+
+* **firework**: If set to true, it will spawn a firework at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
+
+* **title-to-winner**: Show a title and a subtitle to the winner of a duel. The first line must be the title and the second the subtitle.
+
+* **title-to-loser**: Show a title and a subtitle to the loser of a duel. The first line must be the title and the second the subtitle.
+
+* **title-no-winner**: Show a title and a subtitle to both dueling players if there is no winner. The first line must be the title and the second the subtitle.
+
+* **sound-to-winner**: Play a sound to the winner of a duel.
+  * **sound-id**: Sound ID can be found by googling "SPIGOT SOUND \<your-server-version>". You can find the last-update sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+  * **volume** (optional): The sound volume.
+  * **pitch** (optional): The sound pitch.
+
+* **sound-to-loser**: Play a sound to the loser of a duel.
+  * **sound-id**: Sound ID can be found by googling "SPIGOT SOUND \<your-server-version>". You can find the last-update sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+  * **volume** (optional): The sound volume.
+  * **pitch** (optional): The sound pitch.
+
+* **sound-no-winner**: Play a sound to both dueling players if there is no winner.
+  * **sound-id**: Sound ID can be found by googling "SPIGOT SOUND \<your-server-version>". You can find the last-update sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+  * **volume** (optional): The sound volume.
+  * **pitch** (optional): The sound pitch.
+
+* **actionbar-to-winner**: Show an action bar to the winner of a duel.
+
+* **actionbar-to-loser**: Show an action bar to the loser of a duel.
+
+* **actionbar-no-winner**: Show an action bar to both dueling players if there is no winner.
