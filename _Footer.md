@@ -1,1 +1,1 @@
-[![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/) **EasyDuels is an open-source and free plugin for spigot servers, offering a new 1v1 system for your server.**
+**EasyDuels is an open-source and free plugin for spigot servers, offering a new 1v1 system for your server.**
