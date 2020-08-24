@@ -1,8 +1,9 @@
 ### Basic Configuration
 
-This config.yml file is provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change it as you wish.
-You will only find the configuration file. If you want to know how to change it, please check the other parts of the "configuration" section of the wiki.
+The basic configuration consists of 3 files named **arena.yml**, **messages.yml**, **settings.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
+You will only find the configuration files. If you want to know how to change them, please check the other parts of the "configuration" section of the wiki.
 ***
+## arena.yml
 ```yaml
 arena:
   world: world
@@ -15,8 +16,10 @@ arena:
       xyz: 0/0/0
       yaw: 90,0
       pitch: 0,0
-
-
+```
+***
+## messages.yml
+```yaml
 messages:
   player:
     no-permission: '&f[&6&lEasy&c&lDuels&f] &cYou don''t have permission to do that!'
@@ -65,9 +68,12 @@ messages:
     set-spawn-1: '&f[&6&lEasy&c&lDuels&f] &aThe first spawn has been set to your location.'
     set-spawn-2: '&f[&6&lEasy&c&lDuels&f] &aThe second spawn has been set to your location.'
     reloaded: '&f[&6&lEasy&c&lDuels&f] &aSuccessfully reloaded.'
-
-
+```
+***
+## settings.yml
+```yaml
 settings:
+  check-for-updates: true
   blocked-commands:
     all: false
     blacklisted-commands:
