@@ -1,6 +1,6 @@
 ### Fight count
 
-This page will give you all the information you need to change the fight timer part of your configuration file. The fight timer is the time between the start of the match (the end of the lobby timer) and the end of the fight.
+This page will give you all the information you need to change the fight timer part of your configuration file(settings.yml). The fight timer is the time between the start of the match (the end of the lobby timer) and the end of the fight.
 
 *** 
 
