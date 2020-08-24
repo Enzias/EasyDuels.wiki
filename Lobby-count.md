@@ -1,6 +1,6 @@
 ### Lobby count
 
-This page will give you all the information you need to change the lobby timer part of your configuration file. The lobby timer is the time between teleporting players to the arena until the start of the fight.
+This page will give you all the information you need to change the lobby timer part of your configuration file(settings.yml). The lobby timer is the time between teleporting players to the arena until the start of the fight.
 
 *** 
 
