@@ -1,6 +1,6 @@
 # Messages Setup
 
-This page will give you all the information you need to change the messages part of your configuration file.
+This page will give you all the information you need to change the messages part of your configuration file(messages.yml).
 At the moment, you can modify these messages only via the configuration file. 
 All messages support HEX colors for 1.16 versions and basic Minecraft colors. 
 
