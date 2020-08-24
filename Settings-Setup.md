@@ -1,6 +1,6 @@
 ### Settings Setup
 
-This page will give you all the information you need to change the settings part of your configuration file. Note that most settings are contained in the timer. Check [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup) to find more information about the settings part.
+This page will give you all the information you need to change the settings part of your configuration file(settings.yml). Note that most settings are contained in the timer. Check [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup) to find more information about the settings part.
 
 ***
 * **check-for-updates**: If set to true, enable updates checker. If the version you are using on your server is not the latest version available, a message will be displayed in the console.
