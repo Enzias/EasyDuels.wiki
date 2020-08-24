@@ -1,6 +1,6 @@
 ### End count
 
-This page will give you all the information you need to change the end timer part of your configuration file. The end timer is the time between the end of the match and the moment when players will be teleported to their last locations.
+This page will give you all the information you need to change the end timer part of your configuration file(settings.yml). The end timer is the time between the end of the match and the moment when players will be teleported to their last locations.
 
 *** 
 
