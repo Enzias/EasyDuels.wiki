@@ -2,6 +2,9 @@
 
 The basic configuration consists of 3 files named **arena.yml**, **messages.yml**, **settings.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
 You will only find the configuration files. If you want to know how to change them, please check the other parts of the "configuration" section of the wiki.
+
+*These basic configuration files are only functional for 1.12.*
+
 ***
 ## arena.yml
 ```yaml
