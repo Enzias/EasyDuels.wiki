@@ -22,6 +22,6 @@ The name of the world where is your arena.
 With /easyduels admin spawn<1/2>, you can set the first or the second spawn location of your arena to your location.
 Make sure to set both spawn points in the same world, otherwise the last set spawn location's world will be the arena world. 
 
-* **Modifying config.yml**
+* **Modifying arena.yml**
 
 By following [this part](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup#config-explanation) of the wiki, you can manually change the values of the appearance points. You can manually change every value you want. Tips: First, change the spawn points with the commands. Then round the values manually if desired.
