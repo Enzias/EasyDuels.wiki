@@ -4,7 +4,7 @@ Here you can find different basic configuration files. These files are in langua
 #### Available languages :
 - [English](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration)
 - [Français - French](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages#fran%C3%A7ais---french)
-- [中文 - Chinese]()
+- [中文 - Chinese](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages#%E4%B8%AD%E6%96%87---chinese)
 
 ## Français - French
 * messages.yml
