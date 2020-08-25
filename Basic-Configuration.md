@@ -5,6 +5,8 @@ You will only find the configuration files. If you want to know how to change th
 
 *These basic configuration files are only functional for 1.12.*
 
+**New!** Find the basic configuration files in your language! [Click Here!](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages)
+
 ***
 ## arena.yml
 ```yaml
