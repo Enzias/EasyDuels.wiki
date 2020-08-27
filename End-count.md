@@ -52,5 +52,5 @@ For technical reasons, you can't set actions for each second of the timer. Every
 * **broadcast-no-winner**: Broadcast a message to the server if there is no winner for a duel.
   * Available Placeholders: %player1% & %player2%.
 
-* **rewards-command**: Run reward commands as the console. (Supports multiple lines)
+* **reward-commands**: Run reward commands as the console. (Supports multiple lines)
   * Available Placeholders: %winner% & %loser%.
