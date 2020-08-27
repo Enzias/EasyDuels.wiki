@@ -253,4 +253,9 @@ settings:
         actionbar-to-winner: '&aYou won the duel!'
         actionbar-to-loser: '&cYou lost the duel!'
         actionbar-no-winner: '&6There is no winner!'
+        reward-commands:
+          - 'give %winner% diamond_block 1'
+          - 'give %loser% diamond 1'
+        broadcast: '&f[&6&lEasy&c&lDuels&f] &c%winner% &6won the duel against &c%loser%&6!'
+        broadcast-no-winner: '&f[&6&lEasy&c&lDuels&f] &6No one won in the duel between %player1% and %player2%!'
 ```
