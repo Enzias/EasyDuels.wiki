@@ -9,7 +9,7 @@ This page will give you all the information you need to change the end timer par
 ***
 * **actions**:
 In this part, you can completely customize end countdowns.
-For technical reasons, you can't set actions for each second of the timer. Every action is done at the moment when the fight is over.Want to delete an action? No problem, leave it blank or remove the line.
+For technical reasons, you can't set actions for each second of the timer. Every action is done at the moment when the fight is over. Want to delete an action? No problem, leave it blank or remove the line.
 
 ### Available actions:
 
@@ -45,3 +45,12 @@ For technical reasons, you can't set actions for each second of the timer. Every
 * **actionbar-to-loser**: Show an action bar to the loser of a duel.
 
 * **actionbar-no-winner**: Show an action bar to both dueling players if there is no winner.
+
+* **broadcast**: Broadcast a message to the server if there is a winner to the duel.
+  * Available Placeholders: %winner% & %loser%.
+
+* **broadcast-no-winner**: Broadcast a message to the server if there is no winner for a duel.
+  * Available Placeholders: %player1% & %player2%.
+
+* **rewards-command**: Run reward commands as the console. (Supports multiple lines)
+  * Available Placeholders: %winner% & %loser%.
