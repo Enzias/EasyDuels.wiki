@@ -4,7 +4,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
-#### `1.2.0` - Rewards and End Broadcast - Soon!
+#### `1.2.0` - Rewards and End Broadcast
 * **Added** - Rewards at the end of a duel. You can now reward players at the end of a duel. In the actions section of the end timer, add reward-commands. You can add as many commands as you want. For more information see [here](https://github.com/Enzias/EasyDuels/wiki/End-count).
 * **Added** - Broadcast messages. Broadcast is now available at the end of a duel. In the actions section of the end timer, add broadcast to broadcast a message if there is a winner and broadcast-no-winner if there is no winner. As usual, one can work without the other.
 * **Added** - Trident support for 1.13+.
