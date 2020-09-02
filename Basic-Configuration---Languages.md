@@ -1,6 +1,6 @@
 ### Basic Configuration - Languages
 
-Here you can find different basic configuration files. These files are in languages other than English. They are provided by the community. If you want to support the plugin development, you can translate the basic configuration files into your language!
+Here you can find different basic configuration files. These files are in languages other than English. They are provided by the community. If you want to support the plugin development, you can translate the basic configuration files into your language! These files may not be up to date with the latest version!
 #### Available languages :
 - [English](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration)
 - [Français - French](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages#fran%C3%A7ais---french)
