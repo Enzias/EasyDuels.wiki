@@ -11,7 +11,7 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
 * **player**: All these messages can be sent to players without any admin permission.
   * **no-permission**: If a player doesn't have enough permission to do a command.
 
-  * **unknown-command: If a player tries to use an unknown command or use a command with an incorrect number of arguments.
+  * **unknown-command**: If a player tries to use an unknown command or use a command with an incorrect number of arguments.
 
   * **help-message**: If a player does "/easyduels help". This message supports multiple lines.
 
