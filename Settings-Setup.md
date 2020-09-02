@@ -10,7 +10,7 @@ This page will give you all the information you need to change the settings part
   * **blacklisted-commands**: If all is set to false, only those commands will be blocked. Tips: You can only put the start of the command (i.g: if you want to block the commands /tp <player> and /tp accept, you can only put 'tp' and the plugin will block every command that starts with 'tp').
   * **whitelisted-commands**: If all commands are blocked, those commands will no longer be blocked. Tips: You can only put the start of the command (i.g: if you want to unlock the commands /tp <player> and /tp accept, you can only put 'tp' and the plugin will unlock every command that starts with 'tp').
 
-* **queue**: This part concerns the queue system.
+* **queue**: This part concerns the queue system. This new queue system will allow players to wait in turn to fight each other in a duel. It is possible to join the queue after accepting a duel request and with the command /easyduels queue join. You can also leave the queue with /easyduels queue leave.
   * **enable**: If set to true, the queue system will be enabled. If set to false, there will be no queue (commands included). To take effect, this setting requires the server to restart.
   * **max-players**: Maximum players in the queue. IF some tries to join the queue while the queue is full, they will receive a "queue-is-full" message.
   * **queue-join**: All these actions will be sent when a player joins the queue. TIPS: As timer settings, you can remove actions you don't want. Also if you don't want any of these actions to be sent when a player joins the queue. Delete the queue-join part.
