@@ -17,9 +17,9 @@ Command | Permission | Description
 /ed queue leave | easyduels.queue | Leave the duel queue.
 /ed help | easyduels.help | Send the player help message.
 ||
-/ed admin \<player> \<player> | easyduels.admin.duel | Force players to fight in a duel.
-/ed admin queue \<player> | easyduels.admin.queue | Force a player to join the queue.
-/ed admin lock | easyduels.admin.lock | Lock or unlock the arena (Lock the queue and request).
-/ed admin help | easyduels.admin.help | Send the admin help message.
-/ed admin reload | easyduels.admin.reload | Reload the plugin.
-/ed admin spawn<1/2> | easyduels.admin.spawn | Set the first or the second spawn point to your location.
+/ed admin \<player> \<player> | easyduels.admin | Force players to fight in a duel.
+/ed admin queue \<player> | easyduels.admin | Force a player to join the queue.
+/ed admin lock | easyduels.admin | Lock or unlock the arena (Lock the queue and request).
+/ed admin help | easyduels.admin | Send the admin help message.
+/ed admin reload | easyduels.admin | Reload the plugin.
+/ed admin spawn<1/2> | easyduels.admin | Set the first or the second spawn point to your location.
