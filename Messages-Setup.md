@@ -11,6 +11,8 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
 * **player**: All these messages can be sent to players without any admin permission.
   * **no-permission**: If a player doesn't have enough permission to do a command.
 
+  * **unknown-command: If a player tries to use an unknown command or use a command with an incorrect number of arguments.
+
   * **help-message**: If a player does "/easyduels help". This message supports multiple lines.
 
   * **offline-player**: If a player tries to send a duel request to an offline player (or to a player who does not exist).
@@ -61,9 +63,47 @@ The following messages are the result's message. (Check Countdown Setup)
 
   * **duel-lost**: Message to the loser of a duel.
     * Available placeholders: `%winner%/%loser%` - The winner and the loser of a duel.
+
+  * **already-in-queue**: If a player tries to join the queue while already in.
+
+  * **not-in-queue**: If a player tries to leave the queue when they are not in.
+
+  * **join-queue-in-duel**: If a player tries to join the queue while in a duel.
+
+  * **request-duel-in-duel**: If a player tries to request a duel while in a duel.
+
+  * **accept-duel-in-duel**: If a player tries to accept a request while in a duel.
+
+  * **queue-is-full**: If a player tries to join the queue while the queue is full.
+
+  * **arena-is-locked**: If a player tries to join the queue or to request/accept a duel while the queue is locked by an admin.
+
 ***
 * **admin**: All these messages are intended for administrators.
+  * **unknown-command**: If an admin tries to use an unknown command or use a command with an incorrect number of arguments.
+
   * **help-message**: If an admin does "/easyduels admin help". This message supports multiple lines.
+
+  * **arena-locked**: When an admin locks the arena.
+
+  * **arena-unlocked**: When an admin unlocks the arena.
+
+  * **join-in-duel**: If an admin tries to send a player in a duel while the player is already in a duel.
+    * Available placeholders: `%player%` - The player already in a duel.
+
+  * **duel-himself**: If an admin tries to send a player in a duel against himself.
+
+  * **already-in-queue**: If an admin tries to send a player in the queue while the player is already in.
+    * Available placeholders: `%player%` - The player already in the queue.
+
+  * **forced-duel-start**: If a forced duel starts instantly.
+    * Available placeholders: `%player1%/%player2%` - Both dueling players.
+
+  * **forced-duel-queue**: If an admin forces 2 players to join the queue to fight each other.
+    * Available placeholders: `%player1%/%player2%` - Both queued players.
+
+  * **forced-queue**: If an admin forces a player to join the queue.
+    * Available placeholders: `%player%` - Queued player.
 
   * **set-spawn-1**: When an admin set the first spawn point.
   
