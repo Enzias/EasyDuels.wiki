@@ -6,11 +6,12 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 
 #### `1.3.0` - Huge update: Queue System & Creating tournaments & New Settings & New Commands and Permission (Thrusday)
 * **Added** - New Queue System & Settings. This new queue system will allow players to wait in turn to fight each other in a duel. It is possible to join the queue after accepting a duel request and with the command /easyduels queue join. You can also leave the queue with /easyduels queue leave. Please take a look [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup).
-* **Added** - Create tournaments. Now, you can lock the arena and force players to join the queue or to fight in duels. While the arena is locked, players are not able to join the queue or to send duel request on their own. So you can create your own tournaments. You can see new commands [here](https://github.com/Enzias/EasyDuels/wiki/Commands)
+* **Added** - Create tournaments. Now, you can lock the arena and force players to join the queue or to fight in duels. While the arena is locked, players are not able to join the queue or to send duel requests on their own. So you can create your own tournaments. You can see new commands [here](https://github.com/Enzias/EasyDuels/wiki/Commands)
 * **Added** - The message.yml file has been updated. Please take a look [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) .
   * New messages: `player:unknow-command/already-in-queue/not-in-queue/join-queue-in-duel/request-duel-in-duel/accept-duel-in-duel/queue-is-full/arena-is-locked / / admin:unknown-command/arena-locked/arena-unlocked/join-in-duel/duel-himself/already-in-queue/forced-duel-start/forced-duel-queue/forced-queue`!
 * **Fixed** - Blocked Commands Issue.
 
+Thanks for 100 downloads and for the support! If you have any issue or suggestion please check [this](https://github.com/Enzias/EasyDuels/issues)! Do not hesitate to share a review on the plugin page!
 ***
 
 #### `1.2.0` - Rewards and End Broadcast
