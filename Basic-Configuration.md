@@ -28,6 +28,7 @@ arena:
 messages:
   player:
     no-permission: '&f[&6&lEasy&c&lDuels&f] &cYou don''t have permission to do that!'
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cUnknown command. Please use &6/easyduels help&c!'
     help-message:
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
       - ''
@@ -35,6 +36,8 @@ messages:
       - '&6⬥ &c/&6easyduels &6<&cplayer&6> &6- &6Send a duel request to the player.'
       - '&6⬥ &c/&6easyduels &caccept &6<&cplayer&6> &6- &6Accept a duel request from a player.'
       - '&6⬥ &c/&6easyduels &cdeny &6<&cplayer&6> &6- &6Deny a duel request from a player.'
+      - '&6⬥ &c/&6easyduels &cqueue join &6- &6Join the duel queue.'
+      - '&6⬥ &c/&6easyduels &cqueue leave &6- &6Leave the duel queue.'
       - ''
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
     offline-player: '&f[&6&lEasy&c&lDuels&f] &cThe player &6%player% &cis not online or doesn''t exist!'
@@ -60,16 +63,35 @@ messages:
     no-winner: '&f[&6&lEasy&c&lDuels&f] &6No one won the duel!'
     duel-win: '&f[&6&lEasy&c&lDuels&f] &aYou won the duel!'
     duel-lost: '&f[&6&lEasy&c&lDuels&f] &cYou lost the duel!'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &cYou are already in the queue!'
+    not-in-queue: '&f[&6&lEasy&c&lDuels&f] &cYou are not in the queue!'
+    join-queue-in-duel: '&f[&6&lEasy&c&lDuels&f] &cYou can''t join the queue while you are in a duel!'
+    request-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cYou can''t send a request while you are in a duel!'
+    accept-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cYou can''t accept a request while you are in a duel!'
+    queue-is-full: '&f[&6&lEasy&c&lDuels&f] &cThe queue is currently full!'
+    arena-is-locked: '&f[&6&lEasy&c&lDuels&f] &cThe arena is locked!'
   admin:
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cUnknown command. Please use &6/easyduels admin help&c!'
     help-message:
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
       - ''
+      - '&6⬥ &c/&6easyduels &cadmin &6<&cplayer&6> &6<&cplayer&6> &6- &6Force players to fight in a duel.'
+      - '&6⬥ &c/&6easyduels &cadmin &cqueue &6<&cplayer&6> &6- &6Force a player to join the queue.'
       - '&6⬥ &c/&6easyduels &cadmin help &6- &6Send you this message.'
+      - '&6⬥ &c/&6easyduels &cadmin lock &6- &6Lock or unlock the arena (Lock the queue and request).'
       - '&6⬥ &c/&6easyduels &cadmin spawn1 &6- &6Set the first spawn to your location.'
       - '&6⬥ &c/&6easyduels &cadmin spawn2 &6- &6Set the second spawn to your location.'
       - '&6⬥ &c/&6easyduels &cadmin reload &6- &6Reload the plugin.'
       - ''
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+    arena-locked: '&f[&6&lEasy&c&lDuels&f] &aThe arena has been locked.'
+    arena-unlocked: '&f[&6&lEasy&c&lDuels&f] &aThe arena has been unlocked.'
+    join-in-duel: '&f[&6&lEasy&c&lDuels&f] &cThe player %player% is in a duel!'
+    duel-himself: '&f[&6&lEasy&c&lDuels&f] &cA player can''t fight himself in a duel!'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &c%player% is already in the queue!'
+    forced-duel-start: '&f[&6&lEasy&c&lDuels&f] &aA forced duel started between %player1% and %player2%.'
+    forced-duel-queue: '&f[&6&lEasy&c&lDuels&f] &a%You forced &2%player1% &aand &2%player2% &ato join the queue.'
+    forced-queue: '&f[&6&lEasy&c&lDuels&f] &aYou forced &2%player% &ato join the queue.'
     set-spawn-1: '&f[&6&lEasy&c&lDuels&f] &aThe first spawn has been set to your location.'
     set-spawn-2: '&f[&6&lEasy&c&lDuels&f] &aThe second spawn has been set to your location.'
     reloaded: '&f[&6&lEasy&c&lDuels&f] &aSuccessfully reloaded.'
@@ -87,6 +109,39 @@ settings:
     whitelisted-commands:
       - 'tell'
       - 'ban'
+  queue:
+    enable: true
+    max-players: 15
+    queue-join:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &aYou joined the queue. Your position: &2%player_position%&a!'
+      title-to-player:
+        - '&aYou joined the queue!'
+        - '&2(&a%player_position%&2/&a%queue_size%&2)'
+      sound-to-player:
+        sound-id: 'ENTITY_VILLAGER_YES'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&aSuccessfully joined the queue. %queue_size% players in the queue.'
+    queue-leave:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &cYou left the queue. &6%queue_size% players &cin the queue now.'
+      title-to-player:
+        - '&cYou left the queue!'
+        - '&6%queue_size% players in the queue now.'
+      sound-to-player:
+        sound-id: 'ENTITY_VILLAGER_NO'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&cSuccessfully left the queue.'
+    queue-update:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &aYour position in the queue: &2%player_position%&a/&2%queue_size%'
+      title-to-player:
+        - '&aYour position in the queue:'
+        - '&a%player_position%&2/&a%queue_size%'
+      sound-to-players:
+        sound-id: 'ENTITY_VILLAGER_YES'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&aYour position in the queue: &2%player_position%&a/&2%queue_size%'
   timer:
     sync-timer: true
     request:
@@ -257,5 +312,5 @@ settings:
           - 'give %winner% diamond_block 1'
           - 'give %loser% diamond 1'
         broadcast: '&f[&6&lEasy&c&lDuels&f] &c%winner% &6won the duel against &c%loser%&6!'
-        broadcast-no-winner: '&f[&6&lEasy&c&lDuels&f] &6No one won in the duel between %player1% and %player2%!'
+        broadcast-no-winner: '&f[&6&lEasy&c&lDuels&f] &6No one won in the duel between &c%player1% and &c%player2%&6!'
 ```
