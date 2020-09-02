@@ -8,6 +8,7 @@ Here you can find all EasyDuels permissions.
   * [easyduels.admin](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadmin)
   * [easyduels.duel](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsduel)
   * [easyduels.help](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelshelp)
+  * [easyduels.queue](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsqueue)
 
 
 ***
@@ -22,3 +23,5 @@ Here you can find all EasyDuels permissions.
   Gives access to EasyDuels player commands.
 ### `easyduels.help`
   Gives access to /easyduels help command.
+### `easyduels.queue`
+  Gives access to /easyduels queue command.
