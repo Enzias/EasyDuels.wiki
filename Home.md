@@ -11,6 +11,8 @@ EasyDuels is a plugin for **spigot servers** (1.12 - 1.16.2), offering a **new 1
 * A lot of configurable settings.
 * Fully customizable timer & countdown (never seen before)!
 
+More features [here](https://github.com/Enzias/EasyDuels/wiki/Features).
+
 If you need support, check the wiki. Most questions you may have should be answered here.
 For any issue or suggestion click [here](https://github.com/Enzias/EasyDuels/issues).
 Leave a review [here](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/) to support me!
