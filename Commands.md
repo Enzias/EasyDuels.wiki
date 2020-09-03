@@ -19,7 +19,7 @@ Command | Permission | Description
 ||
 /ed admin \<player> \<player> | easyduels.admin | Force players to fight in a duel.
 /ed admin queue \<player> | easyduels.admin | Force a player to join the queue.
-/ed admin lock | easyduels.admin | Lock or unlock the arena (Lock the queue and request).
+/ed admin lock | easyduels.admin | Lock or unlock the arena (Lock the queue and request and delete all players in the queue).
 /ed admin help | easyduels.admin | Send the admin help message.
 /ed admin reload | easyduels.admin | Reload the plugin.
 /ed admin spawn<1/2> | easyduels.admin | Set the first or the second spawn point to your location.
