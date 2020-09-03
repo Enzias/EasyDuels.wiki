@@ -12,6 +12,7 @@ Here you can find different basic configuration files. These files are in langua
 messages:
   player:
     no-permission: '&f[&6&lEasy&c&lDuels&f] &cVous n''avez pas la permission de faire ça !'
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cCommande inconnue. Utilisez &6/easyduels help &c!'
     help-message:
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
       - ''
@@ -44,7 +45,15 @@ messages:
     no-winner: '&f[&6&lEasy&c&lDuels&f] &6Il n''y a pas eu de gagnant pour ce duel !'
     duel-win: '&f[&6&lEasy&c&lDuels&f] &aVous avez gagné ce duel !'
     duel-lost: '&f[&6&lEasy&c&lDuels&f] &cVous avez perdu ce duel !'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &cVous êtes déjà dans la file d''attente !'
+    not-in-queue: '&f[&6&lEasy&c&lDuels&f] &cVous n''êtes pas dans la file d'attente !'
+    join-queue-in-duel: '&f[&6&lEasy&c&lDuels&f] &cVous ne pouvez pas rejoindre la file d''attente pendant un duel !'
+    request-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cVous ne pouvez pas envoyer de demande de duel pendant un duel !'
+    accept-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cVous ne pouvez pas accepter une demande de duel pendant un duel !'
+    queue-is-full: '&f[&6&lEasy&c&lDuels&f] &cLa file d''attente est pleine !'
+    arena-is-locked: '&f[&6&lEasy&c&lDuels&f] &cL''arène est verrouillée !'
   admin:
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cCommande inconnue. Utilisez &6/easyduels admin help &c!'
     help-message:
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
       - ''
@@ -54,6 +63,14 @@ messages:
       - '&6⬥ &c/&6easyduels &cadmin reload &6- &6Reload le plugin.'
       - ''
       - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+    arena-locked: '&f[&6&lEasy&c&lDuels&f] &aL''arène a été verrouillée.'
+    arena-unlocked: '&f[&6&lEasy&c&lDuels&f] &aL''arène a été dévérouillée.'
+    join-in-duel: '&f[&6&lEasy&c&lDuels&f] &cLe joueur &6%player% &cest dans un duel !'
+    duel-himself: '&f[&6&lEasy&c&lDuels&f] &cUn joueur ne peut pas se combattre lui même !'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &c%player% est déjà dans la file d'attente !'
+    forced-duel-start: '&f[&6&lEasy&c&lDuels&f] &aVous avez forcé %player1% et %player2% à se combattre en duel.'
+    forced-duel-queue: '&f[&6&lEasy&c&lDuels&f] &a%Vous avez forcé &2%player1% &aet &2%player2% &aà rejoindre la file d''attente.'
+    forced-queue: '&f[&6&lEasy&c&lDuels&f] &aVous avez forcé &2%player% &aà rejoindre la file d'attente.'
     set-spawn-1: '&f[&6&lEasy&c&lDuels&f] &aLe premier point de spawn a été fixé sur votre position.'
     set-spawn-2: '&f[&6&lEasy&c&lDuels&f] &aLe premier point de spawn a été fixé sur votre position.'
     reloaded: '&f[&6&lEasy&c&lDuels&f] &aReload effectué avec succès.'
@@ -71,6 +88,39 @@ settings:
     whitelisted-commands:
       - 'tell'
       - 'ban'
+  queue:
+    enable: true
+    max-players: 15
+    queue-join:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &aVous avez rejoint la file d''attente. Votre position: &2%player_position% &a!'
+      title-to-player:
+        - '&aVous avez rejoint la file d''attente !'
+        - '&2(&a%player_position%&2/&a%queue_size%&2)'
+      sound-to-player:
+        sound-id: 'ENTITY_VILLAGER_YES'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&aVous avez rejoint la file d''attente. %queue_size% joueurs dans la file.'
+    queue-leave:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &cVous avez quitté la file d'attente. &6%queue_size% joueurs &cdorénavant dans la file.'
+      title-to-player:
+        - '&cVous avez quitté la file d'attente !'
+        - '&6%queue_size% joueurs dorénavant dans la file.'
+      sound-to-player:
+        sound-id: 'ENTITY_VILLAGER_NO'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&cVous avez quitté la file d'attente.'
+    queue-update:
+      message-to-player: '&f[&6&lEasy&c&lDuels&f] &aVotre position dans la file: &2%player_position%&a/&2%queue_size%'
+      title-to-player:
+        - '&aVotre position dans la file:'
+        - '&a%player_position%&2/&a%queue_size%'
+      sound-to-players:
+        sound-id: 'ENTITY_VILLAGER_YES'
+        volume: 1
+        pitch: 1
+      actionbar-to-player: '&aVotre position dans la file: &2%player_position%&a/&2%queue_size%'
   timer:
     sync-timer: true
     request:
