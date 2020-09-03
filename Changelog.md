@@ -4,7 +4,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
-#### `1.3.0` - Huge update: Queue System & Creating tournaments & New Settings & New Commands and Permission (Thrusday)
+#### `1.3.0` - Huge update: Queue System & Creating tournaments & New Settings & New Commands and Permission
 * **Added** - New Queue System & Settings. This new queue system will allow players to wait in turn to fight each other in a duel. It is possible to join the queue after accepting a duel request and with the command /easyduels queue join. You can also leave the queue with /easyduels queue leave. New permission: `easyduels.queue`. Please take a look [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup).
 * **Added** - Create tournaments. Now, you can lock the arena and force players to join the queue or to fight in duels. While the arena is locked, players are not able to join the queue or to send duel requests on their own. So you can create your tournaments. You can see new commands [here](https://github.com/Enzias/EasyDuels/wiki/Commands)
 * **Added** - The message.yml file has been updated. Please take a look [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) .
