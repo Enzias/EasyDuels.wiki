@@ -14,6 +14,8 @@
   * Send messages, players & console commands, title, sound, action bar, broadcast.
   * Custom prizes for winner and loser.
   * Forced Gamemode.
+* Create tournaments.
+* Admin commands and permissions.
 * Custom effects for the winner (firework/explosion).
 * Queue system - 100% configurable.
 * Lightweight and easily configurable.
@@ -23,7 +25,7 @@
 
 ### Here are some features that will be added to the plugin.
 
-* Queue system.
-* Money Bet.
-* Kits.
-* Custom API
+- [x] Queue system. V1.3.0
+- [ ] Money Bet.
+- [ ] Kits.
+- [ ] Placeholders API.
