@@ -5,15 +5,19 @@
 * A single arena for your players to fight in 1v1.
 * Custom spawn points and world.
 * Supports 1.12 to 1.16.2.
-* Configurable Settings
+* Players use their own inventory.
+* 100% Configurable Settings
   * Blacklisted & whitelisted Commands in duels.
   * Custom duels request.
   * Supports Sync and Async timers.
-  * 100% configurable timers and countdowns.
+  * 100% configurable timers and countdowns with a lot of settings.
   * Send messages, players & console commands, title, sound, action bar, broadcast.
-  * Change Gamemode.
-* Lightweight and easily configurable. 
-* More than 25 configurable messages (EasyDuels supports your language).
+  * Custom prizes for winner and loser.
+  * Forced Gamemode.
+* Custom effects for the winner (firework/explosion).
+* Queue system - 100% configurable.
+* Lightweight and easily configurable.
+* More than 45 configurable messages (EasyDuels supports your language).
 
 ## Soon!
 
