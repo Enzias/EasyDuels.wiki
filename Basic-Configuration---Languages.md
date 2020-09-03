@@ -7,7 +7,7 @@ Here you can find different basic configuration files. These files are in langua
 - [中文 - Chinese](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages#%E4%B8%AD%E6%96%87---chinese)
 
 ## Français - French
-* messages.yml
+* messages.yml v1.3.0
 ```yaml
 messages:
   player:
@@ -76,7 +76,7 @@ messages:
     reloaded: '&f[&6&lEasy&c&lDuels&f] &aReload effectué avec succès.'
 ```
 
-* settings.yml
+* settings.yml v1.3.0
 ```yaml
 settings:
   check-for-updates: true
@@ -298,7 +298,7 @@ settings:
 
 ## 中文 - Chinese
 
-* messages.yml
+* messages.yml v1.2.0
 ```yaml
 messages:
   player:
