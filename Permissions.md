@@ -26,4 +26,4 @@ Here you can find all EasyDuels permissions.
 ### `easyduels.queue`
   Gives access to /easyduels queue command.
 ### `easyduels.money`
-  Gives access to /easyduels <player> <money>.
+  Gives access to /easyduels \<player> \<money>.
