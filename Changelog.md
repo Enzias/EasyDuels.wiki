@@ -11,6 +11,8 @@ Stay up to date on the latest bug fixes and additions to the plugin.
   * New money-bet settings: `enable/ minimum-amount/ maximum-amount`
 * **Added** - Custom Command Aliases. You can now change Easyduels aliases by putting your own aliases in the settings.yml file. For more information, check check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup). It remains impossible to change or disable the command /Easyduels for technical reasons.
 * **Fixed/Optimized** - Code optimization and config issue fix.
+
+**Do not forget to update your configuration files(messages.yml & settings.yml) otherwise the new plugin features will not work and the plugin will cause errors.**
 ***
 
 #### `1.3.0` - Huge update: Queue System & Creating tournaments & New Settings & New Commands and Permission
