@@ -4,8 +4,11 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
-#### `1.4.0` - Money Bet/Vault & Custom Command Aliases & Optimization. (Wednesday)
+#### `1.4.0` - Money Bet/Vault & Custom Command Aliases & Optimization.
 * **Added** - New Money Bet System. Players are now allowed to bet money in a duel. They must use /easyduels \<player> [money]. New permission: `easyduels.money`. There are new settings related to the betting system. You now have access to more actions related to money bet. Please check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup). There are also new messages check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) for more information. Admins can also now force duel with a bet amount with /easyduels \<player> \<player> [money]. In order to use this new bet system, your server will need [Vault](https://www.spigotmc.org/resources/vault.34315/) and an Economy Plugin supported by Vault. It is impossible to bypass the system and it has been thought out to avoid any bugs. If you do encounter one, please report it [here](https://github.com/Enzias/EasyDuels/issues).
+  * New messages: `player: duel-request.bet-message/ you-not-enough-money/ player-not-enough-money/ below-minimum/ greater-maximum/ invalid-amount`.
+  * New end-timer actions: `bet-message-to-winner/ bet-message-to-loser/ bet-message-no-winner`
+  * New money-bet settings: `enable/ minimum-amount/ maximum-amount`
 * **Added** - Custom Command Aliases. You can now change Easyduels aliases by putting your own aliases in the settings.yml file. For more information, check check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup). It remains impossible to change or disable the command /Easyduels for technical reasons.
 * **Fixed/Optimized** - Code optimization and config issue fix.
 ***
