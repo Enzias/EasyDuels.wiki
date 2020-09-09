@@ -9,7 +9,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
   * New messages: `player: duel-request.bet-message/ you-not-enough-money/ player-not-enough-money/ below-minimum/ greater-maximum/ invalid-amount`.
   * New end-timer actions: `bet-message-to-winner/ bet-message-to-loser/ bet-message-no-winner`
   * New money-bet settings: `enable/ minimum-amount/ maximum-amount`
-* **Added** - Custom Command Aliases. You can now change Easyduels aliases by putting your own aliases in the settings.yml file. For more information, check check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup). It remains impossible to change or disable the command /Easyduels for technical reasons.
+* **Added** - Custom Command Aliases. You can now change Easyduels aliases by putting your own aliases in the settings.yml file. For more information, check [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup). It remains impossible to change or disable the command /Easyduels for technical reasons.
 * **Fixed/Optimized** - Code optimization and config issue fix.
 
 **Do not forget to update your configuration files(messages.yml & settings.yml) otherwise the new plugin features will not work and the plugin will cause errors.**
