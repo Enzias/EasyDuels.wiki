@@ -52,6 +52,7 @@ messages:
     request-sent: '&f[&6&lEasy&c&lDuels&f] &aYou sent a request to &2%player%&a.'
     duel-request:
       message: '&f[&6&lEasy&c&lDuels&f] &aYou received a duel request from &2%player%&a.'
+      bet-message: '&f[&6&lEasy&c&lDuels&f] &6By accepting this duel request, you will put &c%amount% &6coins at stake.'
       accept:
         button: '&f[&aAccept&f]'
         hover: '&aClick to accept the request !'
@@ -70,6 +71,11 @@ messages:
     accept-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cYou can''t accept a request while you are in a duel!'
     queue-is-full: '&f[&6&lEasy&c&lDuels&f] &cThe queue is currently full!'
     arena-is-locked: '&f[&6&lEasy&c&lDuels&f] &cThe arena is locked!'
+    you-not-enough-money: '&f[&6&lEasy&c&lDuels&f] &cYou don''t have enough money!'
+    player-not-enough-money: '&f[&6&lEasy&c&lDuels&f] &c%player% does not have enough money!'
+    below-minimum: '&f[&6&lEasy&c&lDuels&f] &cYou must bet at least &6%amount% &ccoins!'
+    greater-maximum: '&f[&6&lEasy&c&lDuels&f] &cYou cannot bet more than &6%amount% &ccoins!'
+    invalid-amount: '&f[&6&lEasy&c&lDuels&f] &cPlease enter a valid bet amount!'
   admin:
     unknown-command: '&f[&6&lEasy&c&lDuels&f] &cUnknown command. Please use &6/easyduels admin help&c!'
     help-message:
@@ -90,7 +96,7 @@ messages:
     duel-himself: '&f[&6&lEasy&c&lDuels&f] &cA player can''t fight himself in a duel!'
     already-in-queue: '&f[&6&lEasy&c&lDuels&f] &c%player% is already in the queue!'
     forced-duel-start: '&f[&6&lEasy&c&lDuels&f] &aA forced duel started between &2%player1% &aand &2%player2%.'
-    forced-duel-queue: '&f[&6&lEasy&c&lDuels&f] &a%You forced &2%player1% &aand &2%player2% &ato join the queue.'
+    forced-duel-queue: '&f[&6&lEasy&c&lDuels&f] &aYou forced &2%player1% &aand &2%player2% &ato join the queue.'
     forced-queue: '&f[&6&lEasy&c&lDuels&f] &aYou forced &2%player% &ato join the queue.'
     set-spawn-1: '&f[&6&lEasy&c&lDuels&f] &aThe first spawn has been set to your location.'
     set-spawn-2: '&f[&6&lEasy&c&lDuels&f] &aThe second spawn has been set to your location.'
