@@ -15,6 +15,7 @@
   * Custom prizes for winner and loser.
   * Forced Gamemode.
 * Create tournaments.
+* Money Betting system.
 * Admin commands and permissions.
 * Custom effects for the winner (firework/explosion).
 * Queue system - 100% configurable.
