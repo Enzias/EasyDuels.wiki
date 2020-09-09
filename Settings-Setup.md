@@ -58,5 +58,9 @@ This page will give you all the information you need to change the settings part
     * **actionbar-to-player**: Show an action bar to the player for whom the position in the queue has changed.
       * Available Placeholders: %player_position% - The player position in the queue. %queue_size% - Amount of players in the queue.
 
+* **money-bet**:
+  * **enable**: If set to true, money bet will be enabled.
+  * **minimum-amount**: The minimum amount players must bet. 0 is set by default.
+  * **maximum-amount**: The maximum amount players can bet. Tips: Set it to -1 for no maximum value.
 
 * **timer**: Please check [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup) to find more information about the settings part.
