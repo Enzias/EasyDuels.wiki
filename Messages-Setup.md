@@ -44,6 +44,8 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
   * **duel-request**: Will be sent if a player receives a duel request.
     * **message**: The first message of the duel request.
       * Available placeholders: `%player%` - The player who sent you the duel request.
+    * **bet-message**: The second message of the duel request (only if the player wants to bet some money).
+      * Available placeholders: `%amount%` - The amount of money the player wants to bet.
     * **accept.button**: The clickable accept message showed after the duel request message.
     * **accept.hover**: The hover message of the accept button.
     Clicking on this button will send the command /easyduels accept <the player who sent you the duel request>.
@@ -77,6 +79,19 @@ The following messages are the result's message. (Check Countdown Setup)
   * **queue-is-full**: If a player tries to join the queue while the queue is full.
 
   * **arena-is-locked**: If a player tries to join the queue or to request/accept a duel while the queue is locked by an admin.
+
+  * **you-not-enough-money**: If a player tries to send a request with money bet without having the necessary money.
+
+  * **player-not-enough-money**: If a player tries to send a request with money bet without the player to whom he is sending the request having the necessary money.
+      * Available placeholders: `%player%` - The player you sent a duel request to.
+
+  * **below-minimum**: If a player tries to send a request with money bet with an amount below the minimum amount.
+      * Available placeholders: `%amount%` - The minimum amount the player must bet.
+
+  * **greater-maximum**: If a player tries to send a request with money bet with an amount greater than the maximum amount.
+      * Available placeholders: `%amount%` - The maximum amount the player can bet.
+
+  * **invalid-amount**: If a player tries to send a request with money bet but with an invalid amount (below or equals to 0 or not a number).
 
 ***
 * **admin**: All these messages are intended for administrators.
