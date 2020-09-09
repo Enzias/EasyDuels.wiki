@@ -19,6 +19,15 @@ For technical reasons, you can't set actions for each second of the timer. Every
 
 * **firework**: If set to true, it will spawn a firework at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
 
+* **bet-message-to-winner**: Send to the winner a message if there was money to win.
+  * Available Placeholders: %amount% - The money earned.
+
+* **bet-message-to-loser**: Send to the loser a message if there was money to win.
+  * Available Placeholders: %amount% - The money lost.
+
+* **bet-message-no-winner**: Send to both dueling players a message if there was money to win.
+  * Available Placeholders: %amount% - The money that could have been earned.
+
 * **title-to-winner**: Show a title and a subtitle to the winner of a duel. The first line must be the title and the second the subtitle.
 
 * **title-to-loser**: Show a title and a subtitle to the loser of a duel. The first line must be the title and the second the subtitle.
