@@ -114,6 +114,7 @@ settings:
     - 'duels'
   blocked-commands:
     all: false
+    inventory: true
     blacklisted-commands:
       - 'spawn'
       - 'tp'
