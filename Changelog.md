@@ -4,7 +4,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
-#### `1.4.1` - Blocked Commands Fix.
+#### `1.4.1` - Blocked Commands Fix & Inventory.
 * **Fixed** - Fixed system blocking duel commands that spammed the chat when executing a command.
 * **Fixed/Added** - Fixed blocked commands opening an inventory. Added new settings: blocked-commands.inventory. If set to true, all inventories (inventories of other plugins for example) that the player will try to open (except his own inventory) will be automatically closed.
 
