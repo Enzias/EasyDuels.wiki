@@ -4,7 +4,7 @@
 
 * A single arena for your players to fight in 1v1.
 * Custom spawn points and world.
-* Supports 1.12 to 1.16.2.
+* Supports 1.12 to 1.16.3.
 * Players use their own inventory.
 * 100% Configurable Settings
   * Blacklisted & whitelisted Commands in duels.
