@@ -7,6 +7,7 @@
 
 * [Home Page](https://github.com/Enzias/EasyDuels/wiki)
 * [Download](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/) **Now Available!**
+* [![](https://img.shields.io/badge/Discord%20Server-Join%20Here-%236F85D5?style=flat-square&logo=discord)](https://discord.gg/pQyzSZv)
 * [Installation](https://github.com/Enzias/EasyDuels/wiki/Setup)
 
 ## Basics
