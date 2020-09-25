@@ -19,7 +19,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 
 **Consider have a look at every page in the [wiki](https://github.com/Enzias/EasyDuels/wiki) in order to customize whatever you want in the plugin!**
 
-Thanks for the 200+ downloads and the support! If you have any issues or suggestions please check [this](https://github.com/Enzias/EasyDuels/issues)! Do not hesitate to share a review on the plugin page!
+Thanks for the 200+ downloads and the support! Do not hesitate to share a review on the plugin page!
 ***
 
 #### `1.4.1` - Blocked Commands Fix & Inventory.
