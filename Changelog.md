@@ -4,6 +4,18 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
+#### `1.5.0` - Lobby & Spectate & Minor Addition
+* **Added** - Lobby Spawn. You can now set a lobby to teleport players after a duel. Use /easyduels admin lobby to set the location of the lobby. Please take a look at [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup) for more informations. Also, there is a new admin message: set-lobby.
+* **Added** - Spectate System. Players can now spectate a duel with the command /easyduels spectate join. To set the spectate spawn point, you can use /easyduels admin spectate. Please take a look at [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup) for more information. Also, there are many new settings related to the spectate system like spectate game mode, blocked commands, and more. Players can stop spectating a duel with /easyduels admin spectate leave. There is also new permission related to the spectate system: easyduels.spectate. Check the Wiki for more and complete information if you want to use this new system: [Wiki](https://github.com/Enzias/EasyDuels/wiki). There are also new messages; check [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup).
+* **Added** - Custom Teleportation. Now, you can decide where players must be teleported after a match or after spectating a game. You can choose between their last locations, the lobby, or just no teleportation depending on what they are doing. Please take a look at [here](https://github.com/Enzias/EasyDuels/wiki/End-count) for more information.
+* **Added** - Pre-clickable buttons message. You can now set a message before the accept and the deny button when a request is sent. Please check [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) in the duel-request section.
+* **Added/Fixed** - Reload Command and default value. The reload command now reload every configuration files; you don't need to reload your server anymore(Some settings need a complete reload for technical reasons) so that changes are effective. Also, all configuration files have default values to avoid errors if you are missing a path.
+* **Fixed** - Duel request. You are no longer able to send a request to a player who is in a duel. New message: player.player-in-duel. Check [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup).
+* **Fixed** - Queue system. If the queue is completely empty and you accept a duel request from someone, you will no longer receive the queue join message.
+* **Fixed** - Forced Gamemode. Don't forget to put some ' ' when you are forcing a game mode. Fixed in this update.
+
+***
+
 #### `1.4.1` - Blocked Commands Fix & Inventory.
 * **Fixed** - Fixed system blocking duel commands that spammed the chat when executing a command.
 * **Fixed/Added** - Fixed blocked commands opening an inventory. Added new settings: blocked-commands.inventory. If set to true, all inventories (inventories of other plugins for example) that the player will try to open (except his own inventory) will be automatically closed.
