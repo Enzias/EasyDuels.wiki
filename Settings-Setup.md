@@ -64,4 +64,14 @@ This page will give you all the information you need to change the settings part
   * **minimum-amount**: The minimum amount players must bet. 0 is set by default.
   * **maximum-amount**: The maximum amount players can bet. Tips: Set it to -1 for no maximum value.
 
+* **spectate**:
+  * **enable**: If set to true, players will be able to teleport to the spectate spawn.
+  * **gamemode**: The game mode players will be in if they spectate a duel.
+  * **after-spectate-gamemode**: The game mode players will be in after spectating a duel.
+  * **blocked-commands**: This part concerns commands that are blocked while a player is spectating a duel.
+    * **all**: If set to true, every command will be blocked. If a set to false, no command will be blocked.
+    * **inventory**: If set to true, all inventories (inventories of other plugins for example) that the player will try to open (except his own inventory) will be automatically closed.
+    * **blacklisted-commands**: If all is set to false, only those commands will be blocked. Tips: You can only put the start of the command (i.g: if you want to block the commands /tp <player> and /tp accept, you can only put 'tp' and the plugin will block every command that starts with 'tp').
+    * **whitelisted-commands**: If all commands are blocked, those commands will no longer be blocked. Tips: You can only put the start of the command (i.g: if you want to unlock the commands /tp <player> and /tp accept, you can only put 'tp' and the plugin will unlock every command that starts with 'tp').
+
 * **timer**: Please check [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup) to find more information about the settings part.
