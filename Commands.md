@@ -6,7 +6,7 @@ Here you can find all EasyDuels commands.
 * Permissions for everything can be found [here](https://github.com/Enzias/EasyDuels/wiki/Permissions).
 * \<argument> indicates the argument is required.
 * [argument] indicates the argument is optional.
-* Aliases: easyduels, ed, duels, duel.
+* Aliases: (You can set custom aliases in the settings.yml file) Basic aliases set in the config: easyduels, ed, duels, duel.
 
 Command | Permission | Description
 ------------ | ------------- | -------------
@@ -16,6 +16,8 @@ Command | Permission | Description
 /ed deny \<player> | easyduels.duel | Deny a request from a specified player.
 /ed queue join | easyduels.queue | Join the duel queue.
 /ed queue leave | easyduels.queue | Leave the duel queue.
+/ed spectate join | easyduels.spectate | Start spectating the current duel.
+/ed spectate leave | easyduels.spectate | Stop spectating the current duel.
 /ed help | easyduels.help | Send the player help message.
 ||
 /ed admin \<player> \<player> | easyduels.admin | Force players to fight in a duel.
@@ -25,3 +27,5 @@ Command | Permission | Description
 /ed admin help | easyduels.admin | Send the admin help message.
 /ed admin reload | easyduels.admin | Reload the plugin.
 /ed admin spawn<1/2> | easyduels.admin | Set the first or the second spawn point to your location.
+/ed admin spectate | easyduels.admin | Set the spectate location to your location.
+/ed admin lobby | easyduels.admin | Set the lobby location to your location.
