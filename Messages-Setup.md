@@ -38,6 +38,8 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
 
   * **arena-not-empty**: If the arena is not empty when a player accepts a duel request.
 
+  * **player-in-duel**: If a player tries to send a request to someone that is in a duel.
+
   * **request-sent**: When a player sends a duel request.
     * Available placeholders: `%player%` - The player you sent a duel request to.
 
@@ -46,6 +48,8 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
       * Available placeholders: `%player%` - The player who sent you the duel request.
     * **bet-message**: The second message of the duel request (only if the player wants to bet some money).
       * Available placeholders: `%amount%` - The amount of money the player wants to bet.
+    * **before-button-message**: Message before the accept button and the deny button.
+      * /!\ For some reason, if you are using colors in this message, you will have to put the color code in front of every word(after every space).
     * **accept.button**: The clickable accept message showed after the duel request message.
     * **accept.hover**: The hover message of the accept button.
     Clicking on this button will send the command /easyduels accept <the player who sent you the duel request>.
@@ -93,6 +97,21 @@ The following messages are the result's message. (Check Countdown Setup)
 
   * **invalid-amount**: If a player tries to send a request with money bet but with an invalid amount (below or equals to 0 or not a number).
 
+  * **no-command-spectate**: If a player uses a blocked command while spectating a duel.
+
+  * **now-spectating**: When a player starts spectating a duel.
+
+  * **no-spectating**: When a player stops spectating a duel(because the duel is over or he stops watching by himself).
+
+  * **spectate-in-duel**: If a player tries to spectate a duel while he is in a duel.
+
+  * **already-spectating**: If a player tries to join the spectate mode but he is already spectating the duel.
+
+  * **not-spectating**: If a player tries to stop watching a duel while he wasn't.
+
+  * **no-duel**: If a player tries to spectate a duel while there are none in progress.
+
+
 ***
 * **admin**: All these messages are intended for administrators.
   * **unknown-command**: If an admin tries to use an unknown command or use a command with an incorrect number of arguments.
@@ -123,5 +142,9 @@ The following messages are the result's message. (Check Countdown Setup)
   * **set-spawn-1**: When an admin set the first spawn point.
   
   * **set-spawn-2**: When an admin set the second spawn point.
+
+  * **set-lobby**: When an admin set the lobby location.
+
+  * **set-spectate**: When an admin set the spectate location.
 
   * **reloaded**: When an admin reloads the plugin.
