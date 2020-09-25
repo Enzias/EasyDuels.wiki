@@ -19,6 +19,12 @@ For technical reasons, you can't set actions for each second of the timer. Every
 
 * **firework**: If set to true, it will spawn a firework at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
 
+* **teleport**: This part is about where players will be teleported depending on their situation. Please do not remove this section (you can remove the lines though). For each line, you can set only one value from 0, 1, or 2. 0 will teleport them to their last location. 1 will teleport them to the lobby location. 2 will not teleport them.
+  * **winner**: The winner of a duel.
+  * **loser**: The loser of a duel.
+  * **no-winner**: Both dueling players if there is no winner at the end of a duel.
+  * **spectator**: When a spectator leaves a duel(because the duel is over or because they used /easyduels spectate leave).
+
 * **bet-message-to-winner**: Send to the winner a message if there was money to win.
   * Available Placeholders: %amount% - The money earned.
 
