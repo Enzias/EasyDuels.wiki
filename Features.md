@@ -16,6 +16,7 @@
   * Forced Gamemode.
 * Create tournaments.
 * Money Betting system.
+* Spectating System.
 * Admin commands and permissions.
 * Custom effects for the winner (firework/explosion).
 * Queue system - 100% configurable.
@@ -27,6 +28,6 @@
 ### Here are some features that will be added to the plugin.
 
 - [x] Queue system. V1.3.0
-- [ ] Money Bet.
+- [x] Money Bet.
 - [ ] Kits.
 - [ ] Placeholders API.
