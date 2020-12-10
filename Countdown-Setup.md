@@ -11,4 +11,4 @@ This page will give you all the information you need to change the timer part of
 
 * **lobby**: Check [Lobby count](https://github.com/Enzias/EasyDuels/wiki/Lobby-count).
 * **fight**: Check [Fight count](https://github.com/Enzias/EasyDuels/wiki/Fight-count).
-* **fight**: Check [End count](https://github.com/Enzias/EasyDuels/wiki/End-count).
+* **end**: Check [End count](https://github.com/Enzias/EasyDuels/wiki/End-count).
