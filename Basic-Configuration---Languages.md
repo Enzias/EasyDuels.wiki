@@ -296,6 +296,98 @@ settings:
 ```
 ***
 
+## Deutsche - German
+* messages.yml v1.5.1
+```yaml
+messages:
+  player:
+    no-permission: '&f[&6&lEasy&c&lDuels&f] &Du hast keine Berechtigung um dies zu tun!'
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cUnbekannter Befehl. Bitte benutze  &6/easyduels help&c!'
+    help-message:
+      - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+      - ''
+      - '&6⬥ &c/&6easyduels &chelp &6- &6Sendet dir alle verfügbaren Befehle.'
+      - '&6⬥ &c/&6easyduels &6<&cplayer&6> &6- &6Sendet eine Duell Anfrage zu einen bestimmten Spieler.'
+      - '&6⬥ &c/&6easyduels &caccept &6<&cplayer&6> &6- &6Nimmt die Duell Anfrage eines bestimmten Spielers an.'
+      - '&6⬥ &c/&6easyduels &cdeny &6<&cplayer&6> &6- &6Lehnt die Duell Abfrage eines bestimmten Spielers ab.'
+      - '&6⬥ &c/&6easyduels &cqueue join &6- &6Fügt dich zur Duell Warteschlange hinzu.'
+      - '&6⬥ &c/&6easyduels &cqueue leave &6- &6Entfernt dich aus der Duell Warteschlange.'
+      - ''
+      - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+    offline-player: '&f[&6&lEasy&c&lDuels&f] &cDer Spieler &6%player% &cist derzeit nicht online oder existiert nicht!'
+    duel-yourself: '&f[&6&lEasy&c&lDuels&f] &cDu kannst nicht gegen dich selbst antreten!'
+    no-duel-request: '&f[&6&lEasy&c&lDuels&f] &cDer Spieler &6%player% &chat dir keine Duell Anfrage gesendet!'
+    already-a-request: '&f[&6&lEasy&c&lDuels&f] &cDu hast bereits eine Duell Anfrage geschickt!'
+    request-accept-1: '&f[&6&lEasy&c&lDuels&f] &aThe player &2%player% &ahat deine Duell Anfrage angenommen.'
+    request-accept-2: '&f[&6&lEasy&c&lDuels&f] & aDu hast die Duell Anfrage von &2%player%&a angenommen.'
+    request-deny-1: '&f[&6&lEasy&c&lDuels&f] &c Der Spieler &6%player% &chat deine Duell Anfrage nicht angenommen !'
+    request-deny-2: '&f[&6&lEasy&c&lDuels&f] &aDu hast die Duell Anfrage von &2%player%&a nicht angenommen.'
+    arena-not-empty: '&f[&6&lEasy&c&lDuels&f] &cDiese Arena ist derzeit nicht verfügbar!'
+    player-in-duel: '&f[&6&lEasy&c&lDuels&f] &cDer Spieler &6%player% &c ist bereits in einem Duell!'
+    request-sent: '&f[&6&lEasy&c&lDuels&f] &aDu  hast eine Duell Anfrage an &2%player%&a versendet.'
+    duel-request:
+      message: '&f[&6&lEasy&c&lDuels&f] &aDu hast eine Duell Anfrage von&2%player%&a bekommen.'
+      bet-message: '&f[&6&lEasy&c&lDuels&f] &6Beim akzeptieren dieses Duell wirst du &c%amount% &6 Münzen einsetzen.'
+      before-button-message: '&f[&6&lEasy&c&lDuels&f] &6Wähle &6eine &6Option: '
+      accept:
+        button: '&f[&aAnnehmen&f]'
+        hover: '&aKlicke um die Anfrage anzunehmen!'
+      deny:
+        button: '&f[&cAblehnen&f]'
+        hover: '&cKlicke um die Anfrage abzulehnen!'
+    expired-request: '&f[&6&lEasy&c&lDuels&f] &6Deine Duell Anfrage ist abgelaufen!'
+    no-command: '&f[&6&lEasy&c&lDuels&f] &cDu kannst diesen Command nicht in einem Duell nutzen!'
+    no-winner: '&f[&6&lEasy&c&lDuels&f] &6Niemand hat das Duell gewonnen!'
+    duel-win: '&f[&6&lEasy&c&lDuels&f] &aDu hast das Duell gewonnen!'
+    duel-lost: '&f[&6&lEasy&c&lDuels&f] &cDu haat das Duell verloren!'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &cDu bist bereits in der Warteschlange!'
+    not-in-queue: '&f[&6&lEasy&c&lDuels&f] &cDu bist nicht in der Warteschlange!'
+    join-queue-in-duel: '&f[&6&lEasy&c&lDuels&f] &cDu kannst der Warteschlange nicht betreten, während du in einem Duell bist!'
+    request-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cDu kannst während des Duells keine Duell Anfrage schicken!'
+    accept-duel-in-duel: '&f[&6&lEasy&c&lDuels&f] &cDu kannst während des Duells keine Anfrageb annehmen!'
+    queue-is-full: '&f[&6&lEasy&c&lDuels&f] &cDie Warteschlange ist derzeit voll!'
+    arena-is-locked: '&f[&6&lEasy&c&lDuels&f] &cDiese Arena ist derzeit geschlossenen!'
+    you-not-enough-money: '&f[&6&lEasy&c&lDuels&f] &cDu hast derzeit nicht genug Geld!'
+    player-not-enough-money: '&f[&6&lEasy&c&lDuels&f] &c%player% hat nicht genug Geld!'
+    below-minimum: '&f[&6&lEasy&c&lDuels&f] &cDu musst mindestens &6%amount% &cMünzen bieten!'
+    greater-maximum: '&f[&6&lEasy&c&lDuels&f] &cDu darfst maximal &6%amount% &cMünzen bieten!'
+    invalid-amount: '&f[&6&lEasy&c&lDuels&f] &cBitte benutze einen gültigen Betrag!'
+    no-command-spectate: '&f[&6&lEasy&c&lDuels&f] &cDu kannst diesen Command während des zuschauens nicht benutzen!'
+    now-spectating: '&f[&6&lEasy&c&lDuels&f] &aDu beobachtest ein Duell nun als Zuschauer.'
+    no-spectating: '&f[&6&lEasy&c&lDuels&f] &aDu beobachtest ein Duell nun nicht mehr als Zuschauer.'
+    spectate-in-duel: '&f[&6&lEasy&c&lDuels&f] &cWährend du in einem Duell bist kannst du keinen anderen Duell zuschauen!'
+    already-spectating: '&f[&6&lEasy&c&lDuels&f] &cDu beobachtest das Duell bereits!'
+    not-spectating: '&f[&6&lEasy&c&lDuels&f] &cDu beobachtest gerade kein Duell!'
+    no-duel: '&f[&6&lEasy&c&lDuels&f] &cEs gibt kein Duell zum beobachten!'
+  admin:
+    unknown-command: '&f[&6&lEasy&c&lDuels&f] &cUnknown command. Please use &6/easyduels admin help&c!'
+    help-message:
+      - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+      - ''
+      - '&6⬥ &c/&6easyduels &cadmin &6<&cplayer&6> &6<&cplayer&6> &6- &6Zwingt Spieler dazu gegeneinander anzutreten.'
+      - '&6⬥ &c/&6easyduels &cadmin &cqueue &6<&cplayer&6> &6- &6Zwingt Spieler dazu der Warteschlange beizutreten.'
+      - '&6⬥ &c/&6easyduels &cadmin help &6- &6Zeigt dir alle verfügbaren Admin Befehle an.'
+      - '&6⬥ &c/&6easyduels &cadmin lock &6- &6Schließt oder öffnet die Arena (Deaktiviert oder aktiviert die Warteschlange und das herausfordern von Spielern) .'
+      - '&6⬥ &c/&6easyduels &cadmin spawn1 &6- &6Setzt die erste Spawn Location.'
+      - '&6⬥ &c/&6easyduels &cadmin spawn2 &6- &6Setzt die zweite Spawn Location.'
+      - '&6⬥ &c/&6easyduels &cadmin reload &6- &6Reloadet das Plugin.'
+      - ''
+      - '&6-&c-&6-&c-&6-&c-&6-&c-&6- &6&lEasy&c&lDuels &6-&c-&6-&c-&6-&c-&6-&c-&6-'
+    arena-locked: '&f[&6&lEasy&c&lDuels&f] &aDie Arena wurde deaktiviert.'
+    arena-unlocked: '&f[&6&lEasy&c&lDuels&f] &aDie Arena wurde aktiviert.'
+    join-in-duel: '&f[&6&lEasy&c&lDuels&f] &cDer Spieler &6%player% &cist in einen Duell!'
+    duel-himself: '&f[&6&lEasy&c&lDuels&f] &cDer Spieler kann nicht gegen sich selbst antreten!'
+    already-in-queue: '&f[&6&lEasy&c&lDuels&f] &c%player% ist bereits in der Warteschlange!'
+    forced-duel-start: '&f[&6&lEasy&c&lDuels&f] &aEs ist ein Duell zwischen &2%player1% &aund &2%player2% gestartet.'
+    forced-duel-queue: '&f[&6&lEasy&c&lDuels&f] &aSpieler &2%player1% &aund &2%player2% &asind der Warteschlange beigetreten.'
+    forced-queue: '&f[&6&lEasy&c&lDuels&f] &aDu hast &2%player% &agezwungen der Warteschlange beizutreten.'
+    set-spawn-1: '&f[&6&lEasy&c&lDuels&f] &aDie erste Spawn Location wurde gesetzt.'
+    set-spawn-2: '&f[&6&lEasy&c&lDuels&f] &aDie zweite Spawn Location wurde gesetzt.'
+    set-lobby: '&f[&6&lEasy&c&lDuels&f] &aDie Lobby Location wurde gesetzt.'
+    set-spectate: '&f[&6&lEasy&c&lDuels&f] &aDer Zuschauer Spawn wurde gesetzt.'
+    reloaded: '&f[&6&lEasy&c&lDuels&f] &aDas Plugin wurde erfolgreich geladen.'
+```
+
 ## 中文 - Chinese
 
 * messages.yml v1.2.0
