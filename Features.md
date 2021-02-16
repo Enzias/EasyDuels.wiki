@@ -16,12 +16,12 @@
   * Forced Gamemode.
 * Create tournaments.
 * Money Betting system.
-* Spectating System.
+* Spectating and Lobby System.
 * Admin commands and permissions.
 * Custom effects for the winner (firework/explosion).
 * Queue system - 100% configurable.
 * Lightweight and easily configurable.
-* More than 45 configurable messages (EasyDuels supports your language).
+* Every message is configurable (EasyDuels supports your language).
 
 ## Soon!
 
@@ -29,5 +29,6 @@
 
 - [x] Queue system. V1.3.0
 - [x] Money Bet.
+- [x] Ranks and Experience system.
 - [ ] Kits.
 - [ ] Placeholders API.
