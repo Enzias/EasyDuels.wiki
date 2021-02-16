@@ -14,7 +14,7 @@
 
 * [Features](https://github.com/Enzias/EasyDuels/wiki/Features)
 * [Changelog](https://github.com/Enzias/EasyDuels/wiki/Changelog)
-* [Basic tutorials]()
+* [Basic tutorials](https://github.com/Enzias/EasyDuels/wiki/Basic-tutorials)
 * [Permissions](https://github.com/Enzias/EasyDuels/wiki/Permissions)
 * [Commands](https://github.com/Enzias/EasyDuels/wiki/Commands)
 
