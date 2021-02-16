@@ -16,6 +16,7 @@
   * Forced Gamemode.
 * Create tournaments.
 * Money Betting system.
+* Ranks and Experience System.
 * Spectating and Lobby System.
 * Admin commands and permissions.
 * Custom effects for the winner (firework/explosion).
