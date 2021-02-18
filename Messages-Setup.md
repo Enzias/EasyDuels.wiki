@@ -8,6 +8,8 @@ All messages support HEX colors for 1.16 versions and basic Minecraft colors.
 
 ## Config explanation
 
+* **prefix**: This is the message related to the %prefix% placeholder. This placeholder is accessible in every configuration file - everywhere except commands.
+
 * **player**: All these messages can be sent to players without any admin permission.
   * **no-permission**: If a player doesn't have enough permission to do a command.
 
@@ -70,10 +72,6 @@ The following messages are the result's message. (Check Countdown Setup)
   * **duel-lost**: Message to the loser of a duel.
     * Available placeholders: `%winner%/%loser%` - The winner and the loser of a duel.
 
-  * **already-in-queue**: If a player tries to join the queue while already in.
-
-  * **not-in-queue**: If a player tries to leave the queue when they are not in.
-
   * **join-queue-in-duel**: If a player tries to join the queue while in a duel.
 
   * **request-duel-in-duel**: If a player tries to request a duel while in a duel.
@@ -105,12 +103,16 @@ The following messages are the result's message. (Check Countdown Setup)
 
   * **spectate-in-duel**: If a player tries to spectate a duel while he is in a duel.
 
-  * **already-spectating**: If a player tries to join the spectate mode but he is already spectating the duel.
-
-  * **not-spectating**: If a player tries to stop watching a duel while he wasn't.
-
   * **no-duel**: If a player tries to spectate a duel while there are none in progress.
 
+  * **exp-now**: When the experience of a player is modified, the player will receive this message.
+      * Available placeholders: `%experience%` - Amount of experience points the player has. `%level%` - The level of the player.
+
+  * **exp-gain**: When a player gains experience points from a duel, the player will receive this message.
+      * Available placeholders: `%reward%` - The reward the player got from the duel.
+
+  * **profile**: Experience profile. This message will be used for both personal profiles and others' profiles.
+      * Available placeholders: `%player%` - The Player (The command sender or the targeted player). `%rank%` - Rank name of the player's rank. `%level%` - The level of the player. `%max_level%` - The maximum level set in the config. `%experience%` - The player's experience. `%needed%` - The amount of experience points the player needs to level up. `%cooldown%` - The number of seconds the player has left before being allowed to gain points in a duel.
 
 ***
 * **admin**: All these messages are intended for administrators.
@@ -139,12 +141,41 @@ The following messages are the result's message. (Check Countdown Setup)
   * **forced-queue**: If an admin forces a player to join the queue.
     * Available placeholders: `%player%` - Queued player.
 
-  * **set-spawn-1**: When an admin set the first spawn point.
+  * **invalid-amount**: If the amount of experience points to give/take/set is not valid (upper 0).
+
+  * **give-exp**: When you give an amount of experience to a player.
+    * Available placeholders: `%player%` - The player you gave experience to. `%amount%` - The amount you gave.
+
+  * **take-exp**: When you take an amount of experience to a player.
+    * Available placeholders: `%player%` - The player you take the experience to. `%amount%` - The amount you took.
+
+  * **set-exp**: When you set the amount of experience of a player.
+    * Available placeholders: `%player%` - The player you set the experience. `%amount%` - The amount you set the experience.
+
+  * **reset-exp**: When you reset the experience of a player.
+    * Available placeholders: `%player%` - The player you reset the experience.
+
+  * **give-all-exp**: When you give an amount of experience to all connected players.
+    * Available placeholders: `%amount%` - The amount you gave.
+
+  * **take-all-exp**: When you take an amount of experience to all connected players.
+    * Available placeholders: `%amount%` - The amount you took.
+
+  * **set-all-exp**: When you set the amount of experience of all connected players.
+    * Available placeholders: `%amount%` - The amount you set the experience.
+
+  * **reset-all-exp**: When you reset the experience of a player.
+    * Available placeholders: `%player%` - The player you reset the experience.
+
+  * **now-player-exp**: When you modify the amount of experience of a player.
+    * Available placeholders: `%player%` - The player you modify the experience. `%amount%` - The amount of experience points the player now has.  
+
+  * **set-spawn-1**: When an admin sets the first spawn point.
   
-  * **set-spawn-2**: When an admin set the second spawn point.
+  * **set-spawn-2**: When an admin sets the second spawn point.
 
-  * **set-lobby**: When an admin set the lobby location.
+  * **set-lobby**: When an admin sets the lobby location.
 
-  * **set-spectate**: When an admin set the spectate location.
+  * **set-spectate**: When an admin sets the spectate location.
 
   * **reloaded**: When an admin reloads the plugin.
