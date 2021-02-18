@@ -15,6 +15,8 @@ For technical reasons, you can't set actions for each second of the timer. Every
 
 * **results-message**: If set to true: Send to the winner of the duel the duel-win message. Send to the loser of the duel the duel-lost message. If there is no winner, send the no-winner message to both players (Check [Messages Setup](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup)). Note: If you want to disable those messages, set the variable to false, do not remove the line.
 
+* **keep-inventory**: If set to true, players will not lose their inventory or experience when they die in a duel. Note: If you want to disable this setting, set the variable to false, do not remove the line.
+
 * **fake-explosion**: If set to true, it will create an explosion at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
 
 * **firework**: If set to true, it will spawn a firework at the winner's location. Note: If you want to disable this effect, set the variable to false, do not remove the line.
