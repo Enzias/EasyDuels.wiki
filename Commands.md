@@ -26,10 +26,10 @@ Command | Permission | Description
 /ed admin take <player> <amount> | easyduels.admin.rank | Take an amount of experience points to the specified player.
 /ed admin set <player> <amount> | easyduels.admin.rank | Set the amount of experience points for a specified player.
 /ed admin reset <player> | easyduels.admin.rank | Reset the amount of experience points for a specified player.
-/ed admin giveall <amount> | easyduels.admin.rank | Give an amount of experience points to all connected players.
-/ed admin takeall <amount> | easyduels.admin.rank | Take an amount of experience points to all connected players.
-/ed admin setall <amount> | easyduels.admin.rank | Set the amount of experience points for all connected players.
-/ed admin resetall | easyduels.admin.rank | Reset the amount of experience points for all connected players.
+/ed admin giveall <amount> | easyduels.admin.rankall | Give an amount of experience points to all connected players.
+/ed admin takeall <amount> | easyduels.admin.rankall | Take an amount of experience points to all connected players.
+/ed admin setall <amount> | easyduels.admin.rankall | Set the amount of experience points for all connected players.
+/ed admin resetall | easyduels.admin.rankall | Reset the amount of experience points for all connected players.
 /ed admin help | easyduels.admin.help | Send the admin help message.
 /ed admin reload | easyduels.admin.reload | Reload the plugin.
 /ed admin spawn<1/2> | easyduels.admin.set | Set the first or the second spawn point to your location.
