@@ -6,19 +6,19 @@ Here you can find all EasyDuels permissions.
 
 * [easyduels.*](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduels)
   * [easyduels.admin.*](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadmin)
-    * [easyduels.admin.set]()
-    * [easyduels.admin.reload]()
-    * [easyduels.admin.help]()
-    * [easyduels.admin.manager]()
-    * [easyduels.admin.rank]()
-    * [easyduels.admin.rankall]()
+    * [easyduels.admin.set](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminset)
+    * [easyduels.admin.reload](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminreload)
+    * [easyduels.admin.help](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminhelp)
+    * [easyduels.admin.manager](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminmanager)
+    * [easyduels.admin.rank](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminrank)
+    * [easyduels.admin.rankall](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsadminrankall)
   * [easyduels.duel](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsduel)
   * [easyduels.help](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelshelp)
   * [easyduels.queue](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsqueue)
   * [easyduels.money](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsmoney)
   * [easyduels.spectate](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsspectate)
-  * [easyduels.myprofile]()
-  * [easyduels.othersprofile]()
+  * [easyduels.myprofile](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsmyprofile)
+  * [easyduels.othersprofile](https://github.com/Enzias/EasyDuels/wiki/Permissions#easyduelsothersprofile)
 
 ***
 
