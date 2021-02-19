@@ -4,7 +4,7 @@
 
 **Soon!**
 
-* [How to fix some basic issues?]()
+* [How to fix some basic issues?](https://github.com/Enzias/EasyDuels/wiki/How-to-fix-common-issues-%3F)
 * [Set Arena spawn points, spectate, and lobby]()
 * [Create tournaments]()
 * [Money Betting system]()
