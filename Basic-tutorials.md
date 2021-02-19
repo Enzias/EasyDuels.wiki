@@ -1,5 +1,3 @@
-## Basic Tutorials
-
 ### Here are some tutorials to perfectly use EasyDuels!
 
 **Soon!**
