@@ -4,6 +4,23 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
+#### `1.6.0` - Experience/Ranks System & Lot of changes
+* **Added** - Complete Experience and ranks system to the plugin. You now have access to a complete system that allows your players to gain experience by playing in duels. You can customize everything! When they reach a certain amount of level/experience, players can unlock some ranks with permissions and rewards. With this new system comes new commands [(Click here to see all commands)](https://github.com/Enzias/EasyDuels/wiki/Commands), new permissions [(Click here to see all permissions)](https://github.com/Enzias/EasyDuels/wiki/Permissions) and a new configuration file ([Default Config](https://github.com/Enzias/EasyDuels/wiki/Default-Configuration) & [Ranks Setup](https://github.com/Enzias/EasyDuels/wiki/Ranks-Setup)) and new messages (Check [messages Setup](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup). If you want to know more about it you can check this [tutorial](https://github.com/Enzias/EasyDuels/wiki/Basic-tutorials). If you have any issues or questions, ask for help in the [Discord Server](https://discord.gg/pQyzSZv)!
+* **Added** - Keep Inventory Settings. A new end timer setting is available. Check [End Count Setup](https://github.com/Enzias/EasyDuels/wiki/End-count) for more. This setting allows you to disable the drop of items and experience when a player dies in a duel. Note that if you set this setting to false, that doesn't guarantee items and experience will drop on the floor. 
+* **Added** - Prefix in the config. You can now use the placeholder %prefix% everywhere in the config. This placeholder will be replaced by what you've put in the messages.yml file (Check [Here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) and [Here](https://github.com/Enzias/EasyDuels/wiki/Default-Configuration)).
+* **Changes** - Modification of 2 commands - `/easyduels spectate join/leave` become `/easyduels spectate`. `/easyduels queue join/leave` become `/easyduels queue`. Therefore, those messages can be deleted in the messages.yml file: `messages.player.not-spectating`, `messages.player.already-spectating`, `messages.player.not-in-queue`, `messages.player.already-in-queue`.
+* **Fixed** - 1.16 sound issue. A config sound issue has been fixed. You will now be aware if you have this issue.
+
+**WIKi:** I'm updating the wiki with a lot of new tutorials and information. Check it if you need help or have an issue.
+**DISCORD:** Join the Discord Server NOW! Suggestions, Help, and more! [![​](https://img.shields.io/badge/Discord%20Server-Join%20Here-%236F85D5?style=flat&logo=discord)](https://discord.gg/pQyzSZv)
+
+Consider have a look at every page in the [wiki](https://github.com/Enzias/EasyDuels/wiki) in order to customize whatever you want in the plugin!
+
+Thanks for the 1000+ downloads and the support! Do not hesitate to share a review on the plugin page!
+
+
+***
+
 #### `1.5.1` - Supports for 1.16.4 and 1.16.5 version
 * **Added** - Supports for both 1.16.4 and 1.16.5 Minecraft versions.
 ***
