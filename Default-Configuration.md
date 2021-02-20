@@ -1,11 +1,11 @@
-### Basic Configuration
+### Default Configuration
 
-The basic configuration consists of 3 files named **arena.yml**, **messages.yml**, **settings.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
+The default configuration consists of 3 files named **arena.yml**, **messages.yml**, **settings.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
 You will only find the configuration files. If you want to know how to change them, please check the other parts of the "configuration" section of the wiki.
 
-*These basic configuration files are only fully functional for 1.12.*
+*These default configuration files are only fully functional for 1.12.*
 
-**New!** Find the basic configuration files in your language! [Click Here!](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages)
+**New!** Find the default configuration files in your language! [Click Here!](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages)
 
 ***
 ## arena.yml
