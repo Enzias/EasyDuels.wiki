@@ -24,7 +24,7 @@
 * [Arena Setup](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup)
 * [Messages Setup](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup)
 * [Settings Setup](https://github.com/Enzias/EasyDuels/wiki/Settings-Setup)
-* [Ranks Setup]()
+* [Ranks Setup](https://github.com/Enzias/EasyDuels/wiki/Ranks-Setup)
 * [Countdown Setup](https://github.com/Enzias/EasyDuels/wiki/Countdown-Setup)
   * [Lobby count](https://github.com/Enzias/EasyDuels/wiki/Lobby-count)
   * [Fight count](https://github.com/Enzias/EasyDuels/wiki/Fight-count)
