@@ -1,9 +1,9 @@
 ### Default Configuration
 
-The default configuration consists of 3 files named **arena.yml**, **messages.yml**, **settings.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
+The default configuration consists of 4 files named **arena.yml**, **messages.yml**, **settings.yml**, **ranks.yml** provided with the plugin. You can find it in the "plugins/EasyDuels" file of your Minecraft server and change them as you wish.
 You will only find the configuration files. If you want to know how to change them, please check the other parts of the "configuration" section of the wiki.
 
-*These default configuration files are only fully functional for 1.12.*
+*These default configuration files are only fully functional for 1.12.x*
 
 **New!** Find the default configuration files in your language! [Click Here!](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration---Languages)
 
@@ -371,4 +371,82 @@ settings:
           - 'give %loser% diamond 1'
         broadcast: '&f[&6&lEasy&c&lDuels&f] &c%winner% &6won the duel against &c%loser%&6!'
         broadcast-no-winner: '&f[&6&lEasy&c&lDuels&f] &6No one won in the duel between &c%player1% and &c%player2%&6!'
+```
+***
+## ranks.yml
+``` yaml
+settings:
+  enable: true
+  rank-perms-inheritance: true
+  rank-perms-checker: true
+  no-rank-name: '&fNone'
+  progression:
+    level-formula: '30000*Math.pow(1.025, %level%)-30000'
+    rank-up-actions:
+      message-to-players: '%prefix% &aYou reached the rank: %rank%&a!'
+      title-to-players:
+        - '&6New Rank!'
+        - '&aRank: %rank%'
+      sound-to-players:
+        sound-id: 'ENTITY_PLAYER_LEVELUP'
+        volume: 1
+        pitch: 1
+      actionbar-to-players: '&aNew Rank!'
+      broadcast: '%prefix% &2%player% &areached the rank: %rank%&a!'
+    level-up-actions:
+      message-to-players: '%prefix% &aYou leveled up to level &2%level%&a!'
+      title-to-players:
+        - '&aLevel UP!'
+        - '&2Level %level%'
+      sound-to-players:
+        sound-id: 'ENTITY_PLAYER_LEVELUP'
+        volume: 1
+        pitch: 1
+      actionbar-to-players: '&aLevel UP!'
+      broadcast: '%prefix% &2%player% &aleveled up to level &2%level%&a!'
+    level-up-reward-commands:
+      - 'give %player% diamond %amount%'
+    maximum-level: 100
+    cooldown: 120
+    duel-reward:
+      winner-range: 800-1000
+      no-winner-range: 600
+      loser-range: 200-400
+ranks:
+  '10':
+    name: '&aCoal'
+    permissions:
+      - 'permission.duel.10'
+    reward-commands:
+      - 'give %player% coal_block 1'
+  '30':
+    name: '&eIron'
+    permission:
+      - 'permission.duel.30'
+    reward-commands:
+      - 'give %player% iron_block 1'
+  '50':
+    name: '&6Gold'
+    permission:
+      - 'permission.duel.50'
+    reward-commands:
+      - 'give %player% gold_block 1'
+  '70':
+    name: '&bDiamond'
+    permission:
+      - 'permission.duel.70'
+    reward-commands:
+      - 'give %player% diamond_block 1'
+  '90':
+    name: '&9Obsidian'
+    permission:
+      - 'permission.duel.90'
+    reward-commands:
+      - 'give %player% obsidian 1'
+  '100':
+    name: '&4Invincible'
+    permission:
+      - 'permission.duel.100'
+    reward-commands:
+      - 'give %player% bedrock 1'
 ```
