@@ -9,6 +9,7 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 * **Added** - Keep Inventory Settings. A new end timer setting is available. Check [End Count Setup](https://github.com/Enzias/EasyDuels/wiki/End-count) for more. This setting allows you to disable the drop of items and experience when a player dies in a duel. Note that if you set this setting to false, that doesn't guarantee items and experience will drop on the floor. 
 * **Added** - Prefix in the config. You can now use the placeholder %prefix% everywhere in the config. This placeholder will be replaced by what you've put in the messages.yml file (Check [Here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup) and [Here](https://github.com/Enzias/EasyDuels/wiki/Default-Configuration)).
 * **Changes** - Modification of 2 commands - `/easyduels spectate join/leave` become `/easyduels spectate`. `/easyduels queue join/leave` become `/easyduels queue`. Therefore, those messages can be deleted in the messages.yml file: `messages.player.not-spectating`, `messages.player.already-spectating`, `messages.player.not-in-queue`, `messages.player.already-in-queue`.
+* **Changes** - Modification of permissions. A lot of permissions have been modified so check [this page](https://github.com/Enzias/EasyDuels/wiki/Permissions) to stay in touch!
 * **Fixed** - 1.16 sound issue. A config sound issue has been fixed. You will now be aware if you have this issue.
 
 **WIKi:** I'm updating the wiki with a lot of new tutorials and information. Check it if you need help or have an issue.
