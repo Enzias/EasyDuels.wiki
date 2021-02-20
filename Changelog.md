@@ -4,6 +4,10 @@ Stay up to date on the latest bug fixes and additions to the plugin.
 ## Versions [![Spiget Version](https://img.shields.io/spiget/version/83031?color=%2303a5fc&label=Latest%20version%20of%20EasyDuels&style=flat-square)](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Feasyduels%E2%9A%94%EF%B8%8F-a-complete-1v1-system-1-12-x-1-16-x.83031/)
 ***
 
+#### `1.5.1` - Supports for 1.16.4 and 1.16.5 version
+* **Added** - Supports for both 1.16.4 and 1.16.5 Minecraft versions.
+***
+
 #### `1.5.0` - Lobby & Spectate & Lot of Additions & Discord Server
 * **Added** - Lobby Spawn. You can now set a lobby to teleport players after a duel. Use /easyduels admin lobby to set the location of the lobby. Please take a look at [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup) for more informations. Also, there is a new admin message: set-lobby.
 * **Added** - Spectate System. Players can now spectate a duel with the command /easyduels spectate join. To set the spectate spawn point, you can use /easyduels admin spectate. Please take a look at [here](https://github.com/Enzias/EasyDuels/wiki/Basic-Configuration) and [here](https://github.com/Enzias/EasyDuels/wiki/Arena-Setup) for more information. Also, there are many new settings related to the spectate system like spectate game mode, blocked commands, and more. Players can stop spectating a duel with /easyduels admin spectate leave. There is also new permission related to the spectate system: easyduels.spectate. Check the Wiki for more and complete information if you want to use this new system: [Wiki](https://github.com/Enzias/EasyDuels/wiki). There are also new messages; check [here](https://github.com/Enzias/EasyDuels/wiki/Messages-Setup).
