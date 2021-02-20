@@ -8,7 +8,7 @@
 * [Set Arena spawn points, spectate, and lobby](https://github.com/Enzias/EasyDuels/wiki/Set-Arena-spawn-points,-spectate,-and-lobby)
 * [Create tournaments]() Soon!
 * [Money Betting system]() Soon!
-* [Ranks and Experience System]() Soon!
+* [Ranks and Experience System](https://github.com/Enzias/EasyDuels/wiki/Experience-and-Ranks-System) 
 * [Spectating and Lobby System]() Soon!
 * [Queue system]() Soon!
 
@@ -19,3 +19,6 @@ Learn how to fix basic issues. If you have any issues, please check this link fi
 
 #### [Set Arena spawn points, spectate, and lobby](https://github.com/Enzias/EasyDuels/wiki/Set-Arena-spawn-points,-spectate,-and-lobby)
 Learn how to set different spawn points. You will be able to set the lobby, the spectate, and the duel spawn points on your server with commands and advice to set them perfectly. 
+
+#### [Ranks and Experience System](https://github.com/Enzias/EasyDuels/wiki/Experience-and-Ranks-System) 
+Learn more about the experience and ranks system. You will be able to change whatever you want without fearing destroying the system.
